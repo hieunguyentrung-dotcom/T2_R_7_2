@@ -1,0 +1,1473 @@
+<!DOCTYPE html>
+<html lang="vi"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><title>Reading Test 2 – Part 7 (147–200)</title><style>
+:root{--navy:#18275b;--navy2:#304d9b;--gold:#d5a01e;--bg:#f3f6fb;--text:#20242c;--muted:#687184;--line:#dbe3f0;--green:#197748;--q1:#ffe58f;--q2:#b7ebc6;--q3:#b8dcff;--q4:#ffc7d5;--q5:#ddd0ff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:Arial,'Segoe UI',sans-serif;background:var(--bg);color:var(--text);line-height:1.58}
+header{background:linear-gradient(135deg,var(--navy),var(--navy2));color:#fff;padding:30px 5vw}header h1{margin:0 0 8px;font-size:clamp(1.45rem,3vw,2.05rem)}header p{margin:0;color:#dce6ff;max-width:1100px}
+.toolbar{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.97);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);padding:10px 4vw;display:flex;gap:8px;flex-wrap:wrap;align-items:center;box-shadow:0 3px 10px rgba(26,45,92,.06)}
+.toolbar button{border:1px solid #cdd6e7;background:white;color:var(--navy);font-weight:800;padding:9px 12px;border-radius:9px;cursor:pointer}.toolbar button:hover{background:#eef3ff}.progress{margin-left:auto;color:var(--muted);font-weight:800}
+.quick-nav{max-width:1240px;margin:14px auto 0;padding:0 4vw;display:flex;gap:6px;flex-wrap:wrap}.quick-nav a{text-decoration:none;background:#fff;border:1px solid var(--line);color:var(--navy);padding:5px 9px;border-radius:999px;font-size:.8rem;font-weight:800}
+main{max-width:1240px;margin:auto;padding:18px 4vw 80px}.intro{background:#fff8e4;border-left:5px solid var(--gold);padding:14px 16px;border-radius:10px;margin-bottom:20px}
+.exercise-card{background:#fff;border:1px solid var(--line);border-radius:16px;margin:0 0 25px;padding:20px;box-shadow:0 2px 10px rgba(23,43,91,.07)}
+.card-top{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;border-bottom:1px solid var(--line);padding-bottom:12px}.card-top h2{margin:8px 0 0;color:var(--navy);font-size:1.2rem}.doc-type{color:var(--muted);font-weight:700;font-size:.9rem}.exercise-badge{background:var(--navy);color:#fff;border-radius:999px;padding:7px 13px;font-weight:900}
+.legend{display:flex;gap:6px;flex-wrap:wrap}.legend-chip{border-radius:999px;padding:4px 9px;font-size:.78rem;font-weight:900;border:1px solid rgba(0,0,0,.1)}.q1{--qc:var(--q1)}.q2{--qc:var(--q2)}.q3{--qc:var(--q3)}.q4{--qc:var(--q4)}.q5{--qc:var(--q5)}.legend-chip.q1{background:var(--q1)}.legend-chip.q2{background:var(--q2)}.legend-chip.q3{background:var(--q3)}.legend-chip.q4{background:var(--q4)}.legend-chip.q5{background:var(--q5)}
+.action-row{display:flex;gap:9px;flex-wrap:wrap;margin:14px 0}.action{border:0;border-radius:9px;padding:10px 13px;font-weight:900;cursor:pointer;background:#eaf0ff;color:var(--navy)}.answer-btn{background:#fff0c6}.vi-btn{background:#e7f7ed}.key-btn{background:#f2ebff}
+.reading-grid{display:grid;grid-template-columns:1fr;gap:12px}.passage-panel,.translation-panel{border:1px solid var(--line);border-radius:12px;background:#f8faff;padding:16px}.translation-panel{display:none;background:#f6fff8;border-color:#cde8d5}.show-vi .translation-panel{display:block}.show-vi .reading-grid{grid-template-columns:1fr 1fr}.panel-label{font-size:.78rem;font-weight:900;color:var(--navy);letter-spacing:.06em;margin-bottom:10px}
+.doc{background:#fff;border:1px solid #dbe3ef;border-radius:10px;padding:13px;margin:8px 0}.doc h3{margin:0 0 10px;text-align:center;color:var(--navy)}.multi-doc{display:grid;gap:10px}.messages p{border-left:4px solid #cbd7ea;padding-left:10px}
+table{width:100%;border-collapse:collapse;margin:8px 0}th,td{border:1px solid #bcc7d8;padding:6px;text-align:left}
+.hl{background:transparent;padding:1px 2px;border-radius:4px;box-decoration-break:clone;-webkit-box-decoration-break:clone}.show-keywords .hl.q1{background:var(--q1)}.show-keywords .hl.q2{background:var(--q2)}.show-keywords .hl.q3{background:var(--q3)}.show-keywords .hl.q4{background:var(--q4)}.show-keywords .hl.q5{background:var(--q5)}
+.question-block{border:1px solid var(--line);border-left:6px solid var(--qc);border-radius:12px;padding:15px;margin-top:13px}.question-head{display:flex;align-items:center;gap:8px}.qnum{display:inline-flex;width:42px;height:30px;align-items:center;justify-content:center;border-radius:8px;background:var(--navy);color:#fff;font-weight:900}.q-color-dot{width:12px;height:12px;border-radius:50%;background:var(--qc)}
+.question-en{font-weight:900;color:#1f2f66;margin-top:6px}.question-vi{color:#555;font-style:italic;margin:3px 0 10px}.choices{display:grid;grid-template-columns:repeat(2,minmax(240px,1fr));gap:8px}.choice{display:flex;gap:9px;align-items:flex-start;text-align:left;border:1px solid #cfd8ea;background:#fff;padding:10px 11px;border-radius:10px;cursor:pointer}.choice:hover{background:#f2f5ff}.choice.selected{background:#eef2ff;border-color:var(--navy2)}.choice.correct{background:#e3f7e9;border-color:#55a96c}.choice.wrong{background:#fde9e9;border-color:#d46a6a}.letter{min-width:27px;height:27px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;background:#e9eef9;color:var(--navy);font-weight:900}.choice-en{display:block;font-weight:800}.choice-vi{display:block;color:#5d6470;font-style:italic;margin-top:2px}.selected-note{font-size:.9rem;color:var(--muted);margin-top:7px}
+.answer-panel{display:none;margin-top:12px;background:#edf9f1;border:1px solid #b9dfc5;border-radius:10px;padding:12px 14px}.show-answers .answer-panel{display:block}.answer-title{font-weight:900;color:var(--green)}.answer-vi{color:#38634a;font-style:italic;margin-bottom:7px}.answer-row{margin-top:5px}.tip{margin-top:8px;background:#fff7dd;border-left:4px solid var(--gold);padding:8px 10px;border-radius:6px}
+footer{text-align:center;color:var(--muted);padding:20px 5vw 35px}
+@media(max-width:850px){.show-vi .reading-grid{grid-template-columns:1fr}.choices{grid-template-columns:1fr}.progress{width:100%;margin-left:0}}
+
+/* ===== PART 7: GIAO DIỆN HAI CỘT ===== */
+main{max-width:1600px}
+.quick-nav{max-width:1600px}
+.exercise-card{padding:18px}
+.two-column-layout{
+  display:grid;
+  grid-template-columns:minmax(0,1.18fr) minmax(430px,.82fr);
+  gap:18px;
+  align-items:start;
+  margin-top:14px;
+}
+.reading-column,.question-column{
+  min-width:0;
+  border:1px solid var(--line);
+  border-radius:14px;
+  background:#fff;
+  overflow:hidden;
+}
+.reading-column{
+  box-shadow:0 2px 8px rgba(23,43,91,.05);
+}
+.question-column{
+  background:#f8faff;
+  padding:12px;
+}
+.reading-column .reading-grid{
+  display:grid;
+  grid-template-columns:1fr;
+  gap:0;
+}
+.reading-column .passage-panel,
+.reading-column .translation-panel{
+  border:0;
+  border-radius:0;
+  padding:18px 20px;
+}
+.reading-column .passage-panel{
+  background:#fff;
+}
+.reading-column .translation-panel{
+  border-top:1px solid #cde8d5;
+}
+.show-vi .reading-grid{
+  grid-template-columns:1fr;
+}
+.question-column .questions-wrap{
+  margin-top:0;
+}
+.question-column .question-block{
+  margin-top:0;
+  margin-bottom:12px;
+  background:#fff;
+}
+.question-column .question-block:last-child{
+  margin-bottom:0;
+}
+.question-column .choices{
+  grid-template-columns:1fr;
+}
+.question-column .choice{
+  width:100%;
+}
+.question-column .answer-panel{
+  line-height:1.5;
+}
+.reading-column .doc{
+  overflow-x:auto;
+}
+.reading-column table{
+  min-width:520px;
+}
+.panel-label{
+  position:sticky;
+  top:58px;
+  z-index:3;
+  margin:-18px -20px 14px;
+  padding:10px 20px;
+  background:#eef3ff;
+  border-bottom:1px solid var(--line);
+}
+.translation-panel .panel-label{
+  background:#eaf8ee;
+}
+@media(min-width:1151px){
+  .reading-column{
+    position:sticky;
+    top:68px;
+    align-self:start;
+    max-height:calc(100vh - 84px);
+    overflow:auto;
+  }
+}
+@media(max-width:1150px){
+  .two-column-layout{
+    grid-template-columns:1fr;
+  }
+  .reading-column{
+    position:static;
+    max-height:none;
+    overflow:visible;
+  }
+  .question-column{
+    padding:10px;
+  }
+  .panel-label{
+    position:static;
+  }
+}
+@media(max-width:650px){
+  main{padding-left:10px;padding-right:10px}
+  .quick-nav{padding-left:10px;padding-right:10px}
+  .exercise-card{padding:12px;border-radius:12px}
+  .two-column-layout{gap:12px}
+  .reading-column .passage-panel,
+  .reading-column .translation-panel{padding:15px}
+  .panel-label{margin:-15px -15px 12px;padding:9px 15px}
+  .question-column{padding:8px}
+  .question-block{padding:12px}
+  .reading-column table{min-width:460px}
+}
+</style></head>
+<body><header><h1>📘 READING TEST 2 – PART 7 (147–200)</h1><p>Bản song ngữ có highlight dẫn chứng, đáp án và giải thích. Khi mở đáp án, từ khóa trong bài đọc tự động được tô màu theo từng câu.</p></header>
+<div class="toolbar"><button id="allKeys">🔑 Hiện tất cả từ khóa</button><button id="allVi">🇻🇳 Hiện tất cả bản dịch</button><button id="allAnswers">✓ Hiện tất cả đáp án</button><button id="reset">↺ Làm lại</button><span class="progress" id="progress">Đã chọn 0/54 câu</span></div>
+<nav class="quick-nav"><a href="#p147">Questions 147–148</a><a href="#p149">Questions 149–150</a><a href="#p151">Questions 151–152</a><a href="#p153">Questions 153–154</a><a href="#p155">Questions 155–157</a><a href="#p158">Questions 158–160</a><a href="#p161">Questions 161–163</a><a href="#p164">Questions 164–167</a><a href="#p168">Questions 168–171</a><a href="#p172">Questions 172–175</a><a href="#p176">Questions 176–180</a><a href="#p181">Questions 181–185</a><a href="#p186">Questions 186–190</a><a href="#p191">Questions 191–195</a><a href="#p196">Questions 196–200</a></nav><main><div class="intro"><b>Hướng dẫn:</b> Bài đọc nằm ở <b>cột bên trái</b>; câu hỏi, đáp án và giải thích nằm ở <b>cột bên phải</b>. Chọn đáp án trước. Khi mở đáp án, dẫn chứng liên quan trong bài đọc sẽ tự động được highlight. Trên điện thoại hoặc máy tính bảng, giao diện tự chuyển thành một cột.</div>
+<section class="exercise-card" id="p147">
+<div class="card-top"><div><span class="exercise-badge">Questions 147–148</span><h2>Focus Your Social Media Presence</h2><div class="doc-type">Invitation / Thư mời</div></div><div class="legend"><span class="legend-chip q1">Câu 147</span><span class="legend-chip q2">Câu 148</span></div></div>
+<div class="action-row">
+<button class="action key-btn" type="button">🔑 Hiện từ khóa</button>
+<button class="action vi-btn" type="button">🇻🇳 Hiện bản dịch</button>
+<button class="action answer-btn" type="button">✓ Hiện đáp án &amp; giải thích</button>
+</div>
+<div class="two-column-layout"><div class="reading-column"><div class="reading-grid">
+<div class="passage-panel"><div class="panel-label">BÀI ĐỌC / READING PASSAGE</div><div class="passage-text">
+<div class="doc">
+<h3>Focus Your Social Media Presence</h3>
+<p><span class="hl q1">For small-business owners</span>, it can be a challenge to stand out in a competitive social media environment. Successfully reaching your target market involves knowing how and where to promote your products in a way that is effective and memorable. The Savan Business Center offers support for business owners who need a boost in doing just that. For over 50 years, we have been helping entrepreneurs grow their sales through insight into current industry trends and understanding of our clients’ unique needs.</p>
+<p>Let us help you get more organized in creating effective and far-reaching social media content. Our latest webinar, <i>Focus Your Social Media Presence</i>, will <span class="hl q2">cover topics related to making your business stand out</span>. You can sign up on our event Web page.</p>
+<p><b>Date:</b> February 5<br/><b>Time:</b> 10:00 A.M. to 11:00 A.M.<br/><b>Event Web page:</b> https://www.savanbusinesscenter.com/socialmedia</p>
+</div></div></div>
+<div class="translation-panel"><div class="panel-label">BẢN DỊCH TIẾNG VIỆT</div><div class="translation-text">
+<div class="doc"><h3>Tập trung xây dựng sự hiện diện trên mạng xã hội</h3>
+<p>Đối với các chủ doanh nghiệp nhỏ, việc nổi bật trong môi trường mạng xã hội cạnh tranh có thể là một thách thức. Để tiếp cận thành công thị trường mục tiêu, bạn cần biết cách thức và địa điểm quảng bá sản phẩm sao cho hiệu quả và đáng nhớ. Trung tâm Doanh nghiệp Savan hỗ trợ những chủ doanh nghiệp cần cải thiện lĩnh vực này. Trong hơn 50 năm, chúng tôi đã giúp các doanh nhân tăng doanh số thông qua hiểu biết về xu hướng ngành hiện tại và nhu cầu riêng của khách hàng.</p>
+<p>Hãy để chúng tôi giúp bạn tổ chức tốt hơn việc tạo nội dung mạng xã hội hiệu quả và có phạm vi tiếp cận rộng. Hội thảo trực tuyến mới nhất sẽ trình bày các chủ đề giúp doanh nghiệp của bạn nổi bật. Bạn có thể đăng ký trên trang sự kiện.</p>
+<p><b>Ngày:</b> 5 tháng 2<br/><b>Thời gian:</b> 10:00–11:00 sáng</p></div></div></div>
+</div></div><div class="question-column"><div class="questions-wrap">
+<div class="question-block q1" data-correct="A">
+<div class="question-head"><span class="qnum">147</span><span class="q-color-dot"></span></div>
+<div class="question-en">What is true about the Savan Business Center?</div>
+<div class="question-vi">Điều gì đúng về Trung tâm Doanh nghiệp Savan?</div>
+<div class="choices"><button class="choice" data-letter="A" type="button">
+<span class="letter">A</span><span class="choice-copy"><span class="choice-en">It works with small businesses.</span><span class="choice-vi">Trung tâm làm việc với các doanh nghiệp nhỏ.</span></span></button><button class="choice" data-letter="B" type="button">
+<span class="letter">B</span><span class="choice-copy"><span class="choice-en">It publishes a weekly newsletter.</span><span class="choice-vi">Trung tâm xuất bản bản tin hằng tuần.</span></span></button><button class="choice" data-letter="C" type="button">
+<span class="letter">C</span><span class="choice-copy"><span class="choice-en">It recently launched a new Web site.</span><span class="choice-vi">Trung tâm vừa ra mắt một trang web mới.</span></span></button><button class="choice" data-letter="D" type="button">
+<span class="letter">D</span><span class="choice-copy"><span class="choice-en">It is seeking suggestions for webinar topics.</span><span class="choice-vi">Trung tâm đang tìm đề xuất về chủ đề hội thảo.</span></span></button></div>
+<div class="selected-note">Chưa chọn đáp án.</div>
+<div class="answer-panel">
+<div class="answer-title">✓ Đáp án đúng: (A) It works with small businesses.</div>
+<div class="answer-vi">→ Trung tâm làm việc với các doanh nghiệp nhỏ.</div>
+<div class="answer-row"><b>Dẫn chứng:</b> “For small-business owners” và trung tâm hỗ trợ các chủ doanh nghiệp.</div>
+<div class="answer-row"><b>Giải thích:</b> Bài mời hướng trực tiếp đến chủ doanh nghiệp nhỏ và mô tả dịch vụ hỗ trợ họ.</div>
+<div class="tip"><b>Gợi ý chiến lược:</b> Tìm nhóm khách hàng mà trung tâm đang trực tiếp hỗ trợ.</div>
+</div></div>
+<div class="question-block q2" data-correct="B">
+<div class="question-head"><span class="qnum">148</span><span class="q-color-dot"></span></div>
+<div class="question-en">What is indicated about the webinar?</div>
+<div class="question-vi">Điều gì được cho biết về hội thảo trực tuyến?</div>
+<div class="choices"><button class="choice" data-letter="A" type="button">
+<span class="letter">A</span><span class="choice-copy"><span class="choice-en">It begins at 11:00 A.M.</span><span class="choice-vi">Hội thảo bắt đầu lúc 11 giờ sáng.</span></span></button><button class="choice" data-letter="B" type="button">
+<span class="letter">B</span><span class="choice-copy"><span class="choice-en">It features advice on creating promotional content.</span><span class="choice-vi">Hội thảo có lời khuyên về việc tạo nội dung quảng bá.</span></span></button><button class="choice" data-letter="C" type="button">
+<span class="letter">C</span><span class="choice-copy"><span class="choice-en">It is being offered every month.</span><span class="choice-vi">Hội thảo được tổ chức hằng tháng.</span></span></button><button class="choice" data-letter="D" type="button">
+<span class="letter">D</span><span class="choice-copy"><span class="choice-en">It requires a small fee to attend.</span><span class="choice-vi">Người tham dự phải trả một khoản phí nhỏ.</span></span></button></div>
+<div class="selected-note">Chưa chọn đáp án.</div>
+<div class="answer-panel">
+<div class="answer-title">✓ Đáp án đúng: (B) It features advice on creating promotional content.</div>
+<div class="answer-vi">→ Hội thảo có lời khuyên về việc tạo nội dung quảng bá.</div>
+<div class="answer-row"><b>Dẫn chứng:</b> Hội thảo trình bày các chủ đề về nội dung mạng xã hội giúp doanh nghiệp nổi bật.</div>
+<div class="answer-row"><b>Giải thích:</b> Đó chính là lời khuyên về cách tạo nội dung quảng bá hiệu quả. Thời gian là 10–11 giờ, không phải bắt đầu lúc 11 giờ.</div>
+<div class="tip"><b>Gợi ý chiến lược:</b> Đối chiếu nội dung hội thảo, thời gian và thông tin đăng ký.</div>
+</div></div></div></div></div>
+
+</section>
+<section class="exercise-card" id="p149">
+<div class="card-top"><div><span class="exercise-badge">Questions 149–150</span><h2>Dine Out Darville Is Back!</h2><div class="doc-type">Announcement / Thông báo</div></div><div class="legend"><span class="legend-chip q1">Câu 149</span><span class="legend-chip q2">Câu 150</span></div></div>
+<div class="action-row">
+<button class="action key-btn" type="button">🔑 Hiện từ khóa</button>
+<button class="action vi-btn" type="button">🇻🇳 Hiện bản dịch</button>
+<button class="action answer-btn" type="button">✓ Hiện đáp án &amp; giải thích</button>
+</div>
+<div class="two-column-layout"><div class="reading-column"><div class="reading-grid">
+<div class="passage-panel"><div class="panel-label">BÀI ĐỌC / READING PASSAGE</div><div class="passage-text">
+<div class="doc"><h3>Dine Out Darville Is Back!</h3>
+<p>Dine Out Darville, which runs this year <span class="hl q1">from June 22 to 28</span>, is the perfect chance to try a restaurant in Darville for the first time or revisit one of your favorite restaurants in town. You might even visit multiple restaurants during the weeklong event!</p>
+<p>Twelve popular restaurants will offer special four-course dinners—including <span class="hl q2">a cup of soup, a salad, a main course, and a dessert</span>—all for a reduced price of $30. Reservations are highly recommended. Dine Out Darville welcomes hundreds of locals and tourists each year, and you do not want to miss your opportunity to get a great meal at a great price.</p>
+<p>Visit www.darvillebusinesscouncil.org/dineout for a list of participating restaurants.</p></div></div></div>
+<div class="translation-panel"><div class="panel-label">BẢN DỊCH TIẾNG VIỆT</div><div class="translation-text">
+<div class="doc"><h3>Sự kiện Ăn tối tại Darville đã trở lại!</h3>
+<p>Sự kiện năm nay diễn ra từ ngày 22 đến 28 tháng 6, là cơ hội tuyệt vời để thử một nhà hàng ở Darville lần đầu hoặc quay lại nhà hàng yêu thích. Bạn thậm chí có thể ghé nhiều nhà hàng trong sự kiện kéo dài một tuần.</p>
+<p>Mười hai nhà hàng nổi tiếng sẽ phục vụ bữa tối bốn món đặc biệt gồm một cốc súp, một phần salad, món chính và món tráng miệng với giá ưu đãi 30 đô la. Khách nên đặt chỗ trước. Sự kiện đón hàng trăm người dân địa phương và du khách mỗi năm.</p></div></div></div>
+</div></div><div class="question-column"><div class="questions-wrap">
+<div class="question-block q1" data-correct="A">
+<div class="question-head"><span class="qnum">149</span><span class="q-color-dot"></span></div>
+<div class="question-en">What is mentioned about Dine Out Darville?</div>
+<div class="question-vi">Điều gì được đề cập về Dine Out Darville?</div>
+<div class="choices"><button class="choice" data-letter="A" type="button">
+<span class="letter">A</span><span class="choice-copy"><span class="choice-en">It lasts for one week.</span><span class="choice-vi">Sự kiện kéo dài một tuần.</span></span></button><button class="choice" data-letter="B" type="button">
+<span class="letter">B</span><span class="choice-copy"><span class="choice-en">It is held in a different location each year.</span><span class="choice-vi">Sự kiện được tổ chức ở địa điểm khác nhau mỗi năm.</span></span></button><button class="choice" data-letter="C" type="button">
+<span class="letter">C</span><span class="choice-copy"><span class="choice-en">It is being held for the first time.</span><span class="choice-vi">Đây là lần đầu sự kiện được tổ chức.</span></span></button><button class="choice" data-letter="D" type="button">
+<span class="letter">D</span><span class="choice-copy"><span class="choice-en">It includes both lunch and dinner.</span><span class="choice-vi">Sự kiện bao gồm cả bữa trưa và bữa tối.</span></span></button></div>
+<div class="selected-note">Chưa chọn đáp án.</div>
+<div class="answer-panel">
+<div class="answer-title">✓ Đáp án đúng: (A) It lasts for one week.</div>
+<div class="answer-vi">→ Sự kiện kéo dài một tuần.</div>
+<div class="answer-row"><b>Dẫn chứng:</b> Từ ngày 22 đến 28 tháng 6 và được gọi là “weeklong event”.</div>
+<div class="answer-row"><b>Giải thích:</b> Khoảng thời gian này là một tuần. Bài chỉ nói về bữa tối.</div>
+<div class="tip"><b>Gợi ý chiến lược:</b> Tính thời gian từ ngày bắt đầu đến ngày kết thúc.</div>
+</div></div>
+<div class="question-block q2" data-correct="D">
+<div class="question-head"><span class="qnum">150</span><span class="q-color-dot"></span></div>
+<div class="question-en">What is NOT included in the reduced-price meals?</div>
+<div class="question-vi">Món nào KHÔNG có trong bữa ăn giá ưu đãi?</div>
+<div class="choices"><button class="choice" data-letter="A" type="button">
+<span class="letter">A</span><span class="choice-copy"><span class="choice-en">A cup of soup</span><span class="choice-vi">Một cốc súp</span></span></button><button class="choice" data-letter="B" type="button">
+<span class="letter">B</span><span class="choice-copy"><span class="choice-en">A salad</span><span class="choice-vi">Một phần salad</span></span></button><button class="choice" data-letter="C" type="button">
+<span class="letter">C</span><span class="choice-copy"><span class="choice-en">A dessert</span><span class="choice-vi">Một món tráng miệng</span></span></button><button class="choice" data-letter="D" type="button">
+<span class="letter">D</span><span class="choice-copy"><span class="choice-en">A beverage</span><span class="choice-vi">Một đồ uống</span></span></button></div>
+<div class="selected-note">Chưa chọn đáp án.</div>
+<div class="answer-panel">
+<div class="answer-title">✓ Đáp án đúng: (D) A beverage</div>
+<div class="answer-vi">→ Một đồ uống</div>
+<div class="answer-row"><b>Dẫn chứng:</b> Danh sách bốn món gồm súp, salad, món chính và món tráng miệng.</div>
+<div class="answer-row"><b>Giải thích:</b> Đồ uống không xuất hiện trong danh sách bốn món.</div>
+<div class="tip"><b>Gợi ý chiến lược:</b> Đọc chính xác danh sách các món được bao gồm.</div>
+</div></div></div></div></div>
+
+</section>
+<section class="exercise-card" id="p151">
+<div class="card-top"><div><span class="exercise-badge">Questions 151–152</span><h2>Rainsy To Move Headquarters</h2><div class="doc-type">Article / Bài báo</div></div><div class="legend"><span class="legend-chip q1">Câu 151</span><span class="legend-chip q2">Câu 152</span></div></div>
+<div class="action-row">
+<button class="action key-btn" type="button">🔑 Hiện từ khóa</button>
+<button class="action vi-btn" type="button">🇻🇳 Hiện bản dịch</button>
+<button class="action answer-btn" type="button">✓ Hiện đáp án &amp; giải thích</button>
+</div>
+<div class="two-column-layout"><div class="reading-column"><div class="reading-grid">
+<div class="passage-panel"><div class="panel-label">BÀI ĐỌC / READING PASSAGE</div><div class="passage-text">
+<div class="doc"><h3>Rainsy To Move Headquarters</h3>
+<p><b>DADE (July 11)</b>—Rainsy LLC announced yesterday that it is moving its headquarters to Dade.</p>
+<p>A <span class="hl q1">data storage and analytics firm</span> currently based in Salt Creek, Rainsy has clients that include some of the country’s largest credit card companies, online retailers, and software providers. Rainsy helps these businesses <span class="hl q1">manage and understand their customer data</span>.</p>
+<p>Rainsy is not planning to close its current offices in Salt Creek. However, the Dade location will become its new base of operations, as several members of its executive team will work there. The company’s chief executive officer and chief financial officer will relocate to Dade along with <span class="hl q2">approximately 50 percent of the company’s workforce</span>.</p>
+<p>The office of Rainsy’s chief technology officer will remain in Salt Creek, as will the account management team. The company’s new Dade offices are located at 12 Glacier Parkway.</p></div></div></div>
+<div class="translation-panel"><div class="panel-label">BẢN DỊCH TIẾNG VIỆT</div><div class="translation-text">
+<div class="doc"><h3>Rainsy chuyển trụ sở chính</h3>
+<p>Rainsy LLC thông báo sẽ chuyển trụ sở chính đến Dade.</p>
+<p>Rainsy là công ty lưu trữ và phân tích dữ liệu, hiện đặt tại Salt Creek. Khách hàng gồm các công ty thẻ tín dụng lớn, nhà bán lẻ trực tuyến và nhà cung cấp phần mềm. Rainsy giúp họ quản lý và hiểu dữ liệu khách hàng.</p>
+<p>Công ty không đóng văn phòng Salt Creek, nhưng Dade sẽ trở thành cơ sở hoạt động chính. Giám đốc điều hành, giám đốc tài chính và khoảng 50% nhân sự sẽ chuyển đến Dade. Giám đốc công nghệ và nhóm quản lý khách hàng vẫn ở Salt Creek.</p></div></div></div>
+</div></div><div class="question-column"><div class="questions-wrap">
+<div class="question-block q1" data-correct="A">
+<div class="question-head"><span class="qnum">151</span><span class="q-color-dot"></span></div>
+<div class="question-en">What does Rainsy LLC do?</div>
+<div class="question-vi">Rainsy LLC làm công việc gì?</div>
+<div class="choices"><button class="choice" data-letter="A" type="button">
+<span class="letter">A</span><span class="choice-copy"><span class="choice-en">It stores and analyzes consumer information.</span><span class="choice-vi">Công ty lưu trữ và phân tích thông tin người tiêu dùng.</span></span></button><button class="choice" data-letter="B" type="button">
+<span class="letter">B</span><span class="choice-copy"><span class="choice-en">It sells technology products online.</span><span class="choice-vi">Công ty bán sản phẩm công nghệ trực tuyến.</span></span></button><button class="choice" data-letter="C" type="button">
+<span class="letter">C</span><span class="choice-copy"><span class="choice-en">It processes credit card payments for retailers.</span><span class="choice-vi">Công ty xử lý thanh toán thẻ cho nhà bán lẻ.</span></span></button><button class="choice" data-letter="D" type="button">
+<span class="letter">D</span><span class="choice-copy"><span class="choice-en">It develops computer software programs.</span><span class="choice-vi">Công ty phát triển chương trình phần mềm.</span></span></button></div>
+<div class="selected-note">Chưa chọn đáp án.</div>
+<div class="answer-panel">
+<div class="answer-title">✓ Đáp án đúng: (A) It stores and analyzes consumer information.</div>
+<div class="answer-vi">→ Công ty lưu trữ và phân tích thông tin người tiêu dùng.</div>
+<div class="answer-row"><b>Dẫn chứng:</b> “data storage and analytics firm” và quản lý dữ liệu khách hàng.</div>
+<div class="answer-row"><b>Giải thích:</b> Hoạt động cốt lõi là lưu trữ, phân tích và giúp khách hàng hiểu dữ liệu người tiêu dùng.</div>
+<div class="tip"><b>Gợi ý chiến lược:</b> Phân biệt khách hàng của công ty với dịch vụ mà công ty cung cấp.</div>
+</div></div>
+<div class="question-block q2" data-correct="C">
+<div class="question-head"><span class="qnum">152</span><span class="q-color-dot"></span></div>
+<div class="question-en">Who will be based in Dade?</div>
+<div class="question-vi">Ai sẽ làm việc tại Dade?</div>
+<div class="choices"><button class="choice" data-letter="A" type="button">
+<span class="letter">A</span><span class="choice-copy"><span class="choice-en">Rainsy’s chief technology officer</span><span class="choice-vi">Giám đốc công nghệ của Rainsy</span></span></button><button class="choice" data-letter="B" type="button">
+<span class="letter">B</span><span class="choice-copy"><span class="choice-en">The entire Rainsy executive team</span><span class="choice-vi">Toàn bộ ban điều hành Rainsy</span></span></button><button class="choice" data-letter="C" type="button">
+<span class="letter">C</span><span class="choice-copy"><span class="choice-en">About half of Rainsy’s employees</span><span class="choice-vi">Khoảng một nửa nhân viên Rainsy</span></span></button><button class="choice" data-letter="D" type="button">
+<span class="letter">D</span><span class="choice-copy"><span class="choice-en">The Rainsy account management team</span><span class="choice-vi">Nhóm quản lý khách hàng của Rainsy</span></span></button></div>
+<div class="selected-note">Chưa chọn đáp án.</div>
+<div class="answer-panel">
+<div class="answer-title">✓ Đáp án đúng: (C) About half of Rainsy’s employees</div>
+<div class="answer-vi">→ Khoảng một nửa nhân viên Rainsy</div>
+<div class="answer-row"><b>Dẫn chứng:</b> Khoảng 50% lực lượng lao động sẽ chuyển đến Dade.</div>
+<div class="answer-row"><b>Giải thích:</b> 50% tương đương khoảng một nửa. Giám đốc công nghệ và nhóm quản lý khách hàng vẫn ở Salt Creek.</div>
+<div class="tip"><b>Gợi ý chiến lược:</b> Chú ý con số phần trăm và những bộ phận được nói là vẫn ở Salt Creek.</div>
+</div></div></div></div></div>
+
+</section>
+<section class="exercise-card" id="p153">
+<div class="card-top"><div><span class="exercise-badge">Questions 153–154</span><h2>Printer Paper Messages</h2><div class="doc-type">Text-message chain / Chuỗi tin nhắn</div></div><div class="legend"><span class="legend-chip q1">Câu 153</span><span class="legend-chip q2">Câu 154</span></div></div>
+<div class="action-row">
+<button class="action key-btn" type="button">🔑 Hiện từ khóa</button>
+<button class="action vi-btn" type="button">🇻🇳 Hiện bản dịch</button>
+<button class="action answer-btn" type="button">✓ Hiện đáp án &amp; giải thích</button>
+</div>
+<div class="two-column-layout"><div class="reading-column"><div class="reading-grid">
+<div class="passage-panel"><div class="panel-label">BÀI ĐỌC / READING PASSAGE</div><div class="passage-text">
+<div class="doc messages">
+<p><b>Michael Liu (9:43 A.M.)</b><br/>Hi, Jana. I’m at Biz Plus. The paper you need is out of stock until next week. Will another color work?</p>
+<p><b>Jana Bhat (9:45 A.M.)</b><br/>What are the options?</p>
+<p><b>Michael Liu (9:46 A.M.)</b><br/>They have yellow, green, and pink in the brand that you prefer.</p>
+<p><b>Jana Bhat (9:47 A.M.)</b><br/><span class="hl q1">I really need blue.</span> Are there other brands of blue printer paper?</p>
+<p><b>Michael Liu (9:48 A.M.)</b><br/>Yes, but <span class="hl q1">they’re all a darker blue</span>. They also cost more.</p>
+<p><b>Jana Bhat (9:49 A.M.)</b><br/>OK, forget it. <span class="hl q2">I’ll place an order online.</span></p>
+</div></div></div>
+<div class="translation-panel"><div class="panel-label">BẢN DỊCH TIẾNG VIỆT</div><div class="translation-text">
+<div class="doc messages">
+<p><b>Michael Liu:</b> Tôi đang ở Biz Plus. Loại giấy cô cần hết hàng đến tuần sau. Màu khác có được không?</p>
+<p><b>Jana Bhat:</b> Có những lựa chọn nào?</p>
+<p><b>Michael Liu:</b> Nhãn hiệu cô thích có màu vàng, xanh lá và hồng.</p>
+<p><b>Jana Bhat:</b> Tôi thật sự cần màu xanh dương. Có nhãn khác bán giấy in xanh dương không?</p>
+<p><b>Michael Liu:</b> Có, nhưng tất cả đều là xanh dương đậm hơn và giá cũng cao hơn.</p>
+<p><b>Jana Bhat:</b> Thôi bỏ đi. Tôi sẽ đặt hàng trực tuyến.</p></div></div></div>
+</div></div><div class="question-column"><div class="questions-wrap">
+<div class="question-block q1" data-correct="A">
+<div class="question-head"><span class="qnum">153</span><span class="q-color-dot"></span></div>
+<div class="question-en">What is suggested about the paper Mr. Liu is shopping for?</div>
+<div class="question-vi">Điều gì được suy ra về loại giấy ông Liu đang tìm mua?</div>
+<div class="choices"><button class="choice" data-letter="A" type="button">
+<span class="letter">A</span><span class="choice-copy"><span class="choice-en">It is light blue.</span><span class="choice-vi">Giấy có màu xanh dương nhạt.</span></span></button><button class="choice" data-letter="B" type="button">
+<span class="letter">B</span><span class="choice-copy"><span class="choice-en">It is expensive.</span><span class="choice-vi">Giấy đắt tiền.</span></span></button><button class="choice" data-letter="C" type="button">
+<span class="letter">C</span><span class="choice-copy"><span class="choice-en">It is sold exclusively at Biz Plus.</span><span class="choice-vi">Giấy chỉ được bán tại Biz Plus.</span></span></button><button class="choice" data-letter="D" type="button">
+<span class="letter">D</span><span class="choice-copy"><span class="choice-en">It has been discontinued.</span><span class="choice-vi">Giấy đã ngừng sản xuất.</span></span></button></div>
+<div class="selected-note">Chưa chọn đáp án.</div>
+<div class="answer-panel">
+<div class="answer-title">✓ Đáp án đúng: (A) It is light blue.</div>
+<div class="answer-vi">→ Giấy có màu xanh dương nhạt.</div>
+<div class="answer-row"><b>Dẫn chứng:</b> Jana cần giấy xanh dương; các nhãn khác đều “darker blue”.</div>
+<div class="answer-row"><b>Giải thích:</b> Nếu các lựa chọn thay thế đều đậm hơn, loại giấy ban đầu nhiều khả năng là xanh dương nhạt.</div>
+<div class="tip"><b>Gợi ý chiến lược:</b> So sánh màu cần mua với các lựa chọn được mô tả là “darker”.</div>
+</div></div>
+<div class="question-block q2" data-correct="B">
+<div class="question-head"><span class="qnum">154</span><span class="q-color-dot"></span></div>
+<div class="question-en">At 9:49 A.M., what does Ms. Bhat most likely mean by “OK, forget it”?</div>
+<div class="question-vi">Lúc 9:49, bà Bhat muốn nói gì với câu “OK, forget it”?</div>
+<div class="choices"><button class="choice" data-letter="A" type="button">
+<span class="letter">A</span><span class="choice-copy"><span class="choice-en">She wants to check her budget.</span><span class="choice-vi">Cô ấy muốn kiểm tra ngân sách.</span></span></button><button class="choice" data-letter="B" type="button">
+<span class="letter">B</span><span class="choice-copy"><span class="choice-en">She thinks Mr. Liu should not purchase paper at Biz Plus.</span><span class="choice-vi">Cô ấy cho rằng ông Liu không nên mua giấy tại Biz Plus.</span></span></button><button class="choice" data-letter="C" type="button">
+<span class="letter">C</span><span class="choice-copy"><span class="choice-en">She believes Mr. Liu should not place an order this week.</span><span class="choice-vi">Cô ấy cho rằng ông Liu không nên đặt hàng trong tuần này.</span></span></button><button class="choice" data-letter="D" type="button">
+<span class="letter">D</span><span class="choice-copy"><span class="choice-en">She plans to cancel her order.</span><span class="choice-vi">Cô ấy dự định hủy đơn hàng.</span></span></button></div>
+<div class="selected-note">Chưa chọn đáp án.</div>
+<div class="answer-panel">
+<div class="answer-title">✓ Đáp án đúng: (B) She thinks Mr. Liu should not purchase paper at Biz Plus.</div>
+<div class="answer-vi">→ Cô ấy cho rằng ông Liu không nên mua giấy tại Biz Plus.</div>
+<div class="answer-row"><b>Dẫn chứng:</b> Ngay sau đó cô nói sẽ đặt hàng trực tuyến.</div>
+<div class="answer-row"><b>Giải thích:</b> Cô không muốn ông Liu mua tại cửa hàng và sẽ tự đặt trực tuyến; cô không hủy nhu cầu mua giấy.</div>
+<div class="tip"><b>Gợi ý chiến lược:</b> Đọc hành động cô ấy sẽ thực hiện ngay sau câu nói.</div>
+</div></div></div></div></div>
+
+</section>
+<section class="exercise-card" id="p155">
+<div class="card-top"><div><span class="exercise-badge">Questions 155–157</span><h2>SFMA and Queensland Libraries</h2><div class="doc-type">Letter / Thư</div></div><div class="legend"><span class="legend-chip q1">Câu 155</span><span class="legend-chip q2">Câu 156</span><span class="legend-chip q3">Câu 157</span></div></div>
+<div class="action-row">
+<button class="action key-btn" type="button">🔑 Hiện từ khóa</button>
+<button class="action vi-btn" type="button">🇻🇳 Hiện bản dịch</button>
+<button class="action answer-btn" type="button">✓ Hiện đáp án &amp; giải thích</button>
+</div>
+<div class="two-column-layout"><div class="reading-column"><div class="reading-grid">
+<div class="passage-panel"><div class="panel-label">BÀI ĐỌC / READING PASSAGE</div><div class="passage-text">
+<div class="doc">
+<p>20 May</p><p>Neil Croft, Director<br/>Queensland Libraries<br/>13 Hummocky Road<br/>Brisbane QLD 4003</p>
+<p>Dear Mr. Croft,</p>
+<p>— [1] —. <span class="hl q1">I have read your inquiry about offering financial management courses at libraries across Queensland.</span> The Society for Financial Management Advisors (SFMA) welcomes the opportunity to partner with the libraries to make basic financial management information more widely available.</p>
+<p>You proposed that SFMA members could lead introductory courses at several library branches. <span class="hl q3">— [2] —.</span> SFMA members have offered similar courses to recent graduates, people changing careers, and first-time investors in the past.</p>
+<p>— [3] —. If you have <span class="hl q2">a list of library branches that would host the first series of events</span>, I can suggest facilitators who work near those libraries or would be willing to travel to them. Do you have a general profile of the expected attendees? — [4] —. That information would help us tailor the courses to audience needs and interests.</p>
+<p>I look forward to meeting with you to develop a plan. Please contact me by telephone at 07 5550 1344 to set up a time.</p>
+<p>Sincerely,<br/>Roberta Otney<br/>Chairperson, Society for Financial Management Advisors</p></div></div></div>
+<div class="translation-panel"><div class="panel-label">BẢN DỊCH TIẾNG VIỆT</div><div class="translation-text">
+<div class="doc">
+<p>Bà Otney cho biết đã đọc thư hỏi của ông Croft về việc tổ chức các khóa quản lý tài chính tại các thư viện Queensland. SFMA hoan nghênh cơ hội hợp tác để phổ biến kiến thức quản lý tài chính cơ bản.</p>
+<p>Ông Croft đề xuất thành viên SFMA giảng dạy các khóa nhập môn tại một số chi nhánh. SFMA từng tổ chức khóa tương tự cho sinh viên mới tốt nghiệp, người chuyển nghề và nhà đầu tư lần đầu.</p>
+<p>Nếu có danh sách các thư viện tổ chức chuỗi sự kiện đầu tiên, bà có thể đề xuất giảng viên ở gần hoặc sẵn sàng di chuyển. Bà cũng hỏi về hồ sơ dự kiến của người tham dự để điều chỉnh khóa học cho phù hợp.</p></div></div></div>
+</div></div><div class="question-column"><div class="questions-wrap">
+<div class="question-block q1" data-correct="D">
+<div class="question-head"><span class="qnum">155</span><span class="q-color-dot"></span></div>
+<div class="question-en">Why did Ms. Otney write the letter?</div>
+<div class="question-vi">Vì sao bà Otney viết thư?</div>
+<div class="choices"><button class="choice" data-letter="A" type="button">
+<span class="letter">A</span><span class="choice-copy"><span class="choice-en">To welcome a new library director</span><span class="choice-vi">Để chào mừng giám đốc thư viện mới</span></span></button><button class="choice" data-letter="B" type="button">
+<span class="letter">B</span><span class="choice-copy"><span class="choice-en">To register for an SFMA finance course</span><span class="choice-vi">Để đăng ký khóa tài chính của SFMA</span></span></button><button class="choice" data-letter="C" type="button">
+<span class="letter">C</span><span class="choice-copy"><span class="choice-en">To confirm some educational credentials</span><span class="choice-vi">Để xác nhận một số bằng cấp giáo dục</span></span></button><button class="choice" data-letter="D" type="button">
+<span class="letter">D</span><span class="choice-copy"><span class="choice-en">To reply to a question from Mr. Croft</span><span class="choice-vi">Để trả lời câu hỏi của ông Croft</span></span></button></div>
+<div class="selected-note">Chưa chọn đáp án.</div>
+<div class="answer-panel">
+<div class="answer-title">✓ Đáp án đúng: (D) To reply to a question from Mr. Croft</div>
+<div class="answer-vi">→ Để trả lời câu hỏi của ông Croft</div>
+<div class="answer-row"><b>Dẫn chứng:</b> Bà nói đã đọc “your inquiry”.</div>
+<div class="answer-row"><b>Giải thích:</b> Thư là phản hồi đối với đề nghị/câu hỏi về việc SFMA tổ chức khóa học tại thư viện.</div>
+<div class="tip"><b>Gợi ý chiến lược:</b> Tìm lý do trực tiếp được nêu ở đoạn mở đầu.</div>
+</div></div>
+<div class="question-block q2" data-correct="C">
+<div class="question-head"><span class="qnum">156</span><span class="q-color-dot"></span></div>
+<div class="question-en">What is one thing Ms. Otney requested?</div>
+<div class="question-vi">Bà Otney đã yêu cầu điều gì?</div>
+<div class="choices"><button class="choice" data-letter="A" type="button">
+<span class="letter">A</span><span class="choice-copy"><span class="choice-en">A library membership</span><span class="choice-vi">Thẻ thành viên thư viện</span></span></button><button class="choice" data-letter="B" type="button">
+<span class="letter">B</span><span class="choice-copy"><span class="choice-en">A list of course instructors</span><span class="choice-vi">Danh sách giảng viên khóa học</span></span></button><button class="choice" data-letter="C" type="button">
+<span class="letter">C</span><span class="choice-copy"><span class="choice-en">The locations of some libraries</span><span class="choice-vi">Địa điểm của một số thư viện</span></span></button><button class="choice" data-letter="D" type="button">
+<span class="letter">D</span><span class="choice-copy"><span class="choice-en">Mr. Croft’s telephone number</span><span class="choice-vi">Số điện thoại của ông Croft</span></span></button></div>
+<div class="selected-note">Chưa chọn đáp án.</div>
+<div class="answer-panel">
+<div class="answer-title">✓ Đáp án đúng: (C) The locations of some libraries</div>
+<div class="answer-vi">→ Địa điểm của một số thư viện</div>
+<div class="answer-row"><b>Dẫn chứng:</b> Bà yêu cầu danh sách các chi nhánh sẽ tổ chức sự kiện.</div>
+<div class="answer-row"><b>Giải thích:</b> Danh sách chi nhánh chính là thông tin về địa điểm các thư viện.</div>
+<div class="tip"><b>Gợi ý chiến lược:</b> Tìm danh sách mà bà cần trước khi đề xuất giảng viên.</div>
+</div></div>
+<div class="question-block q3" data-correct="B">
+<div class="question-head"><span class="qnum">157</span><span class="q-color-dot"></span></div>
+<div class="question-en">Where does the sentence “This is something I would be happy to arrange.” best belong?</div>
+<div class="question-vi">Câu “Đây là việc tôi rất sẵn lòng sắp xếp” phù hợp nhất ở vị trí nào?</div>
+<div class="choices"><button class="choice" data-letter="A" type="button">
+<span class="letter">A</span><span class="choice-copy"><span class="choice-en">[1]</span><span class="choice-vi">Vị trí [1]</span></span></button><button class="choice" data-letter="B" type="button">
+<span class="letter">B</span><span class="choice-copy"><span class="choice-en">[2]</span><span class="choice-vi">Vị trí [2]</span></span></button><button class="choice" data-letter="C" type="button">
+<span class="letter">C</span><span class="choice-copy"><span class="choice-en">[3]</span><span class="choice-vi">Vị trí [3]</span></span></button><button class="choice" data-letter="D" type="button">
+<span class="letter">D</span><span class="choice-copy"><span class="choice-en">[4]</span><span class="choice-vi">Vị trí [4]</span></span></button></div>
+<div class="selected-note">Chưa chọn đáp án.</div>
+<div class="answer-panel">
+<div class="answer-title">✓ Đáp án đúng: (B) [2]</div>
+<div class="answer-vi">→ Vị trí [2]</div>
+<div class="answer-row"><b>Dẫn chứng:</b> Ngay trước [2], ông Croft đề xuất thành viên SFMA dẫn dắt các khóa học.</div>
+<div class="answer-row"><b>Giải thích:</b> “This” chỉ việc sắp xếp thành viên SFMA giảng dạy. Câu sau tiếp tục chứng minh họ có kinh nghiệm.</div>
+<div class="tip"><b>Gợi ý chiến lược:</b> Xác định danh từ/hành động mà đại từ “This” thay thế.</div>
+</div></div></div></div></div>
+
+</section>
+<section class="exercise-card" id="p158">
+<div class="card-top"><div><span class="exercise-badge">Questions 158–160</span><h2>Claro Vision</h2><div class="doc-type">Advertisement / Quảng cáo</div></div><div class="legend"><span class="legend-chip q1">Câu 158</span><span class="legend-chip q2">Câu 159</span><span class="legend-chip q3">Câu 160</span></div></div>
+<div class="action-row">
+<button class="action key-btn" type="button">🔑 Hiện từ khóa</button>
+<button class="action vi-btn" type="button">🇻🇳 Hiện bản dịch</button>
+<button class="action answer-btn" type="button">✓ Hiện đáp án &amp; giải thích</button>
+</div>
+<div class="two-column-layout"><div class="reading-column"><div class="reading-grid">
+<div class="passage-panel"><div class="panel-label">BÀI ĐỌC / READING PASSAGE</div><div class="passage-text">
+<div class="doc"><h3>Claro Vision</h3><p><i>The difference is clear.</i></p>
+<p>Take advantage of our <span class="hl q1">limited-time offer: 50% off all eyeglass frames through 30 September</span>.</p>
+<p><b>Other advantages available today and every day:</b></p>
+<ul>
+<li><span class="hl q2">Free eyeglass fittings and adjustments</span></li>
+<li>Money-back guarantee if you are not completely satisfied</li>
+<li>More than 500 locations in shopping malls throughout Canada</li>
+<li><span class="hl q3">Low-cost vision checkups by licensed opticians</span></li>
+</ul>
+<p>To find a store near you, visit www.clarovision.ca/locations or call 416-555-0122.</p></div></div></div>
+<div class="translation-panel"><div class="panel-label">BẢN DỊCH TIẾNG VIỆT</div><div class="translation-text">
+<div class="doc"><h3>Claro Vision</h3>
+<p>Ưu đãi có thời hạn: giảm 50% tất cả gọng kính đến hết ngày 30 tháng 9.</p>
+<p>Các lợi ích hằng ngày: đo và điều chỉnh kính miễn phí; hoàn tiền nếu không hài lòng; hơn 500 địa điểm trong trung tâm mua sắm trên khắp Canada; kiểm tra thị lực giá thấp do chuyên viên kính mắt có giấy phép thực hiện.</p></div></div></div>
+</div></div><div class="question-column"><div class="questions-wrap">
+<div class="question-block q1" data-correct="D">
+<div class="question-head"><span class="qnum">158</span><span class="q-color-dot"></span></div>
+<div class="question-en">Why most likely was the advertisement created?</div>
+<div class="question-vi">Quảng cáo được tạo ra chủ yếu nhằm mục đích gì?</div>
+<div class="choices"><button class="choice" data-letter="A" type="button">
+<span class="letter">A</span><span class="choice-copy"><span class="choice-en">To draw attention to an underused professional service</span><span class="choice-vi">Để thu hút chú ý đến một dịch vụ chuyên môn ít được sử dụng</span></span></button><button class="choice" data-letter="B" type="button">
+<span class="letter">B</span><span class="choice-copy"><span class="choice-en">To publicize the benefits of a warranty policy</span><span class="choice-vi">Để quảng bá lợi ích của chính sách bảo hành</span></span></button><button class="choice" data-letter="C" type="button">
+<span class="letter">C</span><span class="choice-copy"><span class="choice-en">To announce the opening of new store locations</span><span class="choice-vi">Để thông báo mở các cửa hàng mới</span></span></button><button class="choice" data-letter="D" type="button">
+<span class="letter">D</span><span class="choice-copy"><span class="choice-en">To promote a temporary price discount</span><span class="choice-vi">Để quảng bá chương trình giảm giá tạm thời</span></span></button></div>
+<div class="selected-note">Chưa chọn đáp án.</div>
+<div class="answer-panel">
+<div class="answer-title">✓ Đáp án đúng: (D) To promote a temporary price discount</div>
+<div class="answer-vi">→ Để quảng bá chương trình giảm giá tạm thời</div>
+<div class="answer-row"><b>Dẫn chứng:</b> Ưu đãi có thời hạn giảm 50% đến ngày 30 tháng 9.</div>
+<div class="answer-row"><b>Giải thích:</b> Thông điệp nổi bật nhất là chương trình giảm giá trong thời gian giới hạn.</div>
+<div class="tip"><b>Gợi ý chiến lược:</b> Xác định thông tin được đặt nổi bật và có thời hạn.</div>
+</div></div>
+<div class="question-block q2" data-correct="D">
+<div class="question-head"><span class="qnum">159</span><span class="q-color-dot"></span></div>
+<div class="question-en">What is stated about Claro Vision stores?</div>
+<div class="question-vi">Điều gì được nêu về các cửa hàng Claro Vision?</div>
+<div class="choices"><button class="choice" data-letter="A" type="button">
+<span class="letter">A</span><span class="choice-copy"><span class="choice-en">They are larger than competitors’ stores.</span><span class="choice-vi">Cửa hàng lớn hơn đối thủ.</span></span></button><button class="choice" data-letter="B" type="button">
+<span class="letter">B</span><span class="choice-copy"><span class="choice-en">They accept all major credit cards.</span><span class="choice-vi">Cửa hàng nhận mọi thẻ tín dụng lớn.</span></span></button><button class="choice" data-letter="C" type="button">
+<span class="letter">C</span><span class="choice-copy"><span class="choice-en">They are located next to shopping malls.</span><span class="choice-vi">Cửa hàng nằm cạnh trung tâm mua sắm.</span></span></button><button class="choice" data-letter="D" type="button">
+<span class="letter">D</span><span class="choice-copy"><span class="choice-en">They provide eyeglass fittings at no cost.</span><span class="choice-vi">Cửa hàng đo chỉnh kính miễn phí.</span></span></button></div>
+<div class="selected-note">Chưa chọn đáp án.</div>
+<div class="answer-panel">
+<div class="answer-title">✓ Đáp án đúng: (D) They provide eyeglass fittings at no cost.</div>
+<div class="answer-vi">→ Cửa hàng đo chỉnh kính miễn phí.</div>
+<div class="answer-row"><b>Dẫn chứng:</b> “Free eyeglass fittings and adjustments.”</div>
+<div class="answer-row"><b>Giải thích:</b> “Free” đồng nghĩa với “at no cost”.</div>
+<div class="tip"><b>Gợi ý chiến lược:</b> Tìm dịch vụ được ghi rõ là miễn phí.</div>
+</div></div>
+<div class="question-block q3" data-correct="B">
+<div class="question-head"><span class="qnum">160</span><span class="q-color-dot"></span></div>
+<div class="question-en">What is stated about vision checkups?</div>
+<div class="question-vi">Điều gì được nêu về việc kiểm tra thị lực?</div>
+<div class="choices"><button class="choice" data-letter="A" type="button">
+<span class="letter">A</span><span class="choice-copy"><span class="choice-en">They are completed by a partner company.</span><span class="choice-vi">Do công ty đối tác thực hiện.</span></span></button><button class="choice" data-letter="B" type="button">
+<span class="letter">B</span><span class="choice-copy"><span class="choice-en">They are performed by a certified professional.</span><span class="choice-vi">Do chuyên gia có chứng nhận thực hiện.</span></span></button><button class="choice" data-letter="C" type="button">
+<span class="letter">C</span><span class="choice-copy"><span class="choice-en">They should be done every ten months.</span><span class="choice-vi">Nên thực hiện mỗi mười tháng.</span></span></button><button class="choice" data-letter="D" type="button">
+<span class="letter">D</span><span class="choice-copy"><span class="choice-en">They are offered on a limited number of days.</span><span class="choice-vi">Chỉ được cung cấp trong một số ngày giới hạn.</span></span></button></div>
+<div class="selected-note">Chưa chọn đáp án.</div>
+<div class="answer-panel">
+<div class="answer-title">✓ Đáp án đúng: (B) They are performed by a certified professional.</div>
+<div class="answer-vi">→ Do chuyên gia có chứng nhận thực hiện.</div>
+<div class="answer-row"><b>Dẫn chứng:</b> Kiểm tra thị lực do “licensed opticians” thực hiện.</div>
+<div class="answer-row"><b>Giải thích:</b> Người có giấy phép là chuyên gia được chứng nhận.</div>
+<div class="tip"><b>Gợi ý chiến lược:</b> Diễn giải cụm “licensed opticians”.</div>
+</div></div></div></div></div>
+
+</section>
+<section class="exercise-card" id="p161">
+<div class="card-top"><div><span class="exercise-badge">Questions 161–163</span><h2>Rossery Building Corporation</h2><div class="doc-type">Letter / Thư</div></div><div class="legend"><span class="legend-chip q1">Câu 161</span><span class="legend-chip q2">Câu 162</span><span class="legend-chip q3">Câu 163</span></div></div>
+<div class="action-row">
+<button class="action key-btn" type="button">🔑 Hiện từ khóa</button>
+<button class="action vi-btn" type="button">🇻🇳 Hiện bản dịch</button>
+<button class="action answer-btn" type="button">✓ Hiện đáp án &amp; giải thích</button>
+</div>
+<div class="two-column-layout"><div class="reading-column"><div class="reading-grid">
+<div class="passage-panel"><div class="panel-label">BÀI ĐỌC / READING PASSAGE</div><div class="passage-text">
+<div class="doc">
+<p><b>Rossery Building Corporation</b><br/>2710 South Exmouth Drive<br/>Singapore 188509</p><p>1 April</p>
+<p>Elizabeth Balakrishnan<br/>Bala Home Furnishings<br/>416 Holliton Drive C2<br/>Singapore 793801</p>
+<p>Dear Ms. Balakrishnan,</p>
+<p><span class="hl q1">This is a reminder that the one-year lease for your space will end on 30 April. Please contact my office to make an appointment to renew your lease.</span> There will be a small increase in rent and fees because of rising operating costs.</p>
+<p><b>Updated charges upon lease renewal:</b></p>
+<table><tr><td>Monthly rental</td><td>S$1,800.00</td></tr><tr class="hl q2"><td>Parking space fee</td><td>S$50.00</td></tr><tr><td>Cleaning service</td><td>S$10.00</td></tr><tr><td>Security fee</td><td>S$35.00</td></tr><tr><th>Total monthly charge</th><th>S$1,895.00</th></tr></table>
+<p>If you are not renewing your lease, please notify our office by 15 April. Plan to vacate the property by 5 P.M. on 30 April. There will be an inspection, and there may be charges for repairs or damages beyond normal usage.</p>
+<p>Kind regards,<br/><span class="hl q3">Alexis Tan</span></p></div></div></div>
+<div class="translation-panel"><div class="panel-label">BẢN DỊCH TIẾNG VIỆT</div><div class="translation-text">
+<div class="doc">
+<p>Công ty Rossery nhắc bà Balakrishnan rằng hợp đồng thuê một năm sẽ kết thúc ngày 30 tháng 4 và đề nghị liên hệ để gia hạn. Tiền thuê và phí tăng nhẹ do chi phí vận hành.</p>
+<p>Phí mới gồm: tiền thuê S$1.800, chỗ đỗ xe S$50, vệ sinh S$10, an ninh S$35; tổng cộng S$1.895 mỗi tháng.</p>
+<p>Nếu không gia hạn, bà phải báo trước ngày 15 tháng 4, rời mặt bằng trước 5 giờ chiều ngày 30 tháng 4 và có thể phải trả phí sửa chữa sau kiểm tra.</p></div></div></div>
+</div></div><div class="question-column"><div class="questions-wrap">
+<div class="question-block q1" data-correct="C">
+<div class="question-head"><span class="qnum">161</span><span class="q-color-dot"></span></div>
+<div class="question-en">What is the purpose of the letter?</div>
+<div class="question-vi">Mục đích của bức thư là gì?</div>
+<div class="choices"><button class="choice" data-letter="A" type="button">
+<span class="letter">A</span><span class="choice-copy"><span class="choice-en">To explain the fees for equipment installation</span><span class="choice-vi">Giải thích phí lắp đặt thiết bị</span></span></button><button class="choice" data-letter="B" type="button">
+<span class="letter">B</span><span class="choice-copy"><span class="choice-en">To offer a discount on a service</span><span class="choice-vi">Đề nghị giảm giá dịch vụ</span></span></button><button class="choice" data-letter="C" type="button">
+<span class="letter">C</span><span class="choice-copy"><span class="choice-en">To provide information about a lease agreement</span><span class="choice-vi">Cung cấp thông tin về hợp đồng thuê</span></span></button><button class="choice" data-letter="D" type="button">
+<span class="letter">D</span><span class="choice-copy"><span class="choice-en">To request a change to a property amenity</span><span class="choice-vi">Yêu cầu thay đổi tiện ích của bất động sản</span></span></button></div>
+<div class="selected-note">Chưa chọn đáp án.</div>
+<div class="answer-panel">
+<div class="answer-title">✓ Đáp án đúng: (C) To provide information about a lease agreement</div>
+<div class="answer-vi">→ Cung cấp thông tin về hợp đồng thuê</div>
+<div class="answer-row"><b>Dẫn chứng:</b> Thư thông báo hết hạn, gia hạn và các mức phí thuê mới.</div>
+<div class="answer-row"><b>Giải thích:</b> Toàn bộ thư cung cấp thông tin về việc gia hạn hợp đồng thuê.</div>
+<div class="tip"><b>Gợi ý chiến lược:</b> Xác định chủ đề được nhắc xuyên suốt thư.</div>
+</div></div>
+<div class="question-block q2" data-correct="D">
+<div class="question-head"><span class="qnum">162</span><span class="q-color-dot"></span></div>
+<div class="question-en">According to the letter, what must Ms. Balakrishnan pay for each month?</div>
+<div class="question-vi">Theo thư, bà Balakrishnan phải trả khoản nào mỗi tháng?</div>
+<div class="choices"><button class="choice" data-letter="A" type="button">
+<span class="letter">A</span><span class="choice-copy"><span class="choice-en">Furniture rental</span><span class="choice-vi">Phí thuê đồ nội thất</span></span></button><button class="choice" data-letter="B" type="button">
+<span class="letter">B</span><span class="choice-copy"><span class="choice-en">Office supplies</span><span class="choice-vi">Vật tư văn phòng</span></span></button><button class="choice" data-letter="C" type="button">
+<span class="letter">C</span><span class="choice-copy"><span class="choice-en">An inspection fee</span><span class="choice-vi">Phí kiểm tra</span></span></button><button class="choice" data-letter="D" type="button">
+<span class="letter">D</span><span class="choice-copy"><span class="choice-en">A parking space</span><span class="choice-vi">Chỗ đỗ xe</span></span></button></div>
+<div class="selected-note">Chưa chọn đáp án.</div>
+<div class="answer-panel">
+<div class="answer-title">✓ Đáp án đúng: (D) A parking space</div>
+<div class="answer-vi">→ Chỗ đỗ xe</div>
+<div class="answer-row"><b>Dẫn chứng:</b> Bảng phí có “Parking space fee — S$50.00”.</div>
+<div class="answer-row"><b>Giải thích:</b> Phí chỗ đỗ xe nằm trong các khoản thu hằng tháng.</div>
+<div class="tip"><b>Gợi ý chiến lược:</b> Đọc bảng “Updated charges”.</div>
+</div></div>
+<div class="question-block q3" data-correct="B">
+<div class="question-head"><span class="qnum">163</span><span class="q-color-dot"></span></div>
+<div class="question-en">Who most likely is Ms. Tan?</div>
+<div class="question-vi">Bà Tan nhiều khả năng là ai?</div>
+<div class="choices"><button class="choice" data-letter="A" type="button">
+<span class="letter">A</span><span class="choice-copy"><span class="choice-en">A repair person</span><span class="choice-vi">Nhân viên sửa chữa</span></span></button><button class="choice" data-letter="B" type="button">
+<span class="letter">B</span><span class="choice-copy"><span class="choice-en">A property manager</span><span class="choice-vi">Quản lý bất động sản</span></span></button><button class="choice" data-letter="C" type="button">
+<span class="letter">C</span><span class="choice-copy"><span class="choice-en">A cleaning person</span><span class="choice-vi">Nhân viên vệ sinh</span></span></button><button class="choice" data-letter="D" type="button">
+<span class="letter">D</span><span class="choice-copy"><span class="choice-en">A security company employee</span><span class="choice-vi">Nhân viên công ty an ninh</span></span></button></div>
+<div class="selected-note">Chưa chọn đáp án.</div>
+<div class="answer-panel">
+<div class="answer-title">✓ Đáp án đúng: (B) A property manager</div>
+<div class="answer-vi">→ Quản lý bất động sản</div>
+<div class="answer-row"><b>Dẫn chứng:</b> Bà đại diện công ty tòa nhà, quản lý gia hạn, tiền thuê và kiểm tra mặt bằng.</div>
+<div class="answer-row"><b>Giải thích:</b> Các nhiệm vụ này phù hợp với quản lý bất động sản.</div>
+<div class="tip"><b>Gợi ý chiến lược:</b> Suy ra nghề nghiệp từ các trách nhiệm của người gửi.</div>
+</div></div></div></div></div>
+
+</section>
+<section class="exercise-card" id="p164">
+<div class="card-top"><div><span class="exercise-badge">Questions 164–167</span><h2>Proposed Contract Changes</h2><div class="doc-type">E-mail / Thư điện tử</div></div><div class="legend"><span class="legend-chip q1">Câu 164</span><span class="legend-chip q2">Câu 165</span><span class="legend-chip q3">Câu 166</span><span class="legend-chip q4">Câu 167</span></div></div>
+<div class="action-row">
+<button class="action key-btn" type="button">🔑 Hiện từ khóa</button>
+<button class="action vi-btn" type="button">🇻🇳 Hiện bản dịch</button>
+<button class="action answer-btn" type="button">✓ Hiện đáp án &amp; giải thích</button>
+</div>
+<div class="two-column-layout"><div class="reading-column"><div class="reading-grid">
+<div class="passage-panel"><div class="panel-label">BÀI ĐỌC / READING PASSAGE</div><div class="passage-text">
+<div class="doc">
+<p><b>To:</b> lkhoury@britelyauto.co.uk<br/><b>From:</b> khagel@qualiview.co.uk<br/><b>Date:</b> 14 April<br/><b>Subject:</b> Your proposed changes</p>
+<p>Dear Ms. Khoury,</p>
+<p>Thank you for forwarding your <span class="hl q1">proposed revisions to the contract for Qualiview Ltd. to be your wholesale supplier of automotive window glass</span>.</p>
+<p>First, we will gladly agree to an extension of the contract term from one to three years. Secondly, I am not sure what more we can do to <span class="hl q3">address your concerns</span> about packaging materials. We use custom-built crates and innovative packaging to reduce breakage during shipping. While we will replace goods damaged in transit, we do not agree to pay an additional penalty fee.</p>
+<p>I would like to discuss this further next week; however, I will be out of the office through Tuesday afternoon. Would you be available to meet <span class="hl q4">before 11:00 A.M. on either Wednesday or Thursday</span>? Friday is also possible.</p>
+<p>Best regards,<br/>Karl Hagel<br/><span class="hl q2">Qualiview Ltd.</span></p></div></div></div>
+<div class="translation-panel"><div class="panel-label">BẢN DỊCH TIẾNG VIỆT</div><div class="translation-text">
+<div class="doc">
+<p>Ông Hagel cảm ơn bà Khoury đã gửi các sửa đổi đề xuất cho hợp đồng để Qualiview trở thành nhà cung cấp bán buôn kính cửa sổ ô tô.</p>
+<p>Qualiview đồng ý kéo dài hợp đồng từ một lên ba năm nhưng không đồng ý trả thêm phí phạt nếu hàng hư hỏng khi vận chuyển. Công ty dùng thùng đóng riêng và vật liệu đóng gói tiên tiến, đồng thời sẽ thay hàng hư.</p>
+<p>Ông muốn thảo luận thêm, nhưng vắng mặt đến chiều thứ Ba. Ông có thể họp trước 11 giờ sáng thứ Tư hoặc thứ Năm, hoặc vào thứ Sáu.</p></div></div></div>
+</div></div><div class="question-column"><div class="questions-wrap">
+<div class="question-block q1" data-correct="D">
+<div class="question-head"><span class="qnum">164</span><span class="q-color-dot"></span></div>
+<div class="question-en">Why did Mr. Hagel write the e-mail?</div>
+<div class="question-vi">Vì sao ông Hagel viết e-mail?</div>
+<div class="choices"><button class="choice" data-letter="A" type="button">
+<span class="letter">A</span><span class="choice-copy"><span class="choice-en">To report damage to an item</span><span class="choice-vi">Báo cáo một món hàng bị hư</span></span></button><button class="choice" data-letter="B" type="button">
+<span class="letter">B</span><span class="choice-copy"><span class="choice-en">To finalize a purchase</span><span class="choice-vi">Hoàn tất một giao dịch mua</span></span></button><button class="choice" data-letter="C" type="button">
+<span class="letter">C</span><span class="choice-copy"><span class="choice-en">To request a product sample</span><span class="choice-vi">Yêu cầu mẫu sản phẩm</span></span></button><button class="choice" data-letter="D" type="button">
+<span class="letter">D</span><span class="choice-copy"><span class="choice-en">To negotiate a contract</span><span class="choice-vi">Đàm phán hợp đồng</span></span></button></div>
+<div class="selected-note">Chưa chọn đáp án.</div>
+<div class="answer-panel">
+<div class="answer-title">✓ Đáp án đúng: (D) To negotiate a contract</div>
+<div class="answer-vi">→ Đàm phán hợp đồng</div>
+<div class="answer-row"><b>Dẫn chứng:</b> Ông trả lời các sửa đổi hợp đồng, đồng ý một số điểm và từ chối một số điểm.</div>
+<div class="answer-row"><b>Giải thích:</b> Đây là quá trình thương lượng các điều khoản hợp đồng.</div>
+<div class="tip"><b>Gợi ý chiến lược:</b> Chú ý các từ “proposed revisions”, “agree” và “do not agree”.</div>
+</div></div>
+<div class="question-block q2" data-correct="B">
+<div class="question-head"><span class="qnum">165</span><span class="q-color-dot"></span></div>
+<div class="question-en">What is indicated about Qualiview Ltd.?</div>
+<div class="question-vi">Điều gì được cho biết về Qualiview Ltd.?</div>
+<div class="choices"><button class="choice" data-letter="A" type="button">
+<span class="letter">A</span><span class="choice-copy"><span class="choice-en">It sells its products online.</span><span class="choice-vi">Công ty bán sản phẩm trực tuyến.</span></span></button><button class="choice" data-letter="B" type="button">
+<span class="letter">B</span><span class="choice-copy"><span class="choice-en">It makes windows for cars.</span><span class="choice-vi">Công ty sản xuất kính/cửa sổ cho ô tô.</span></span></button><button class="choice" data-letter="C" type="button">
+<span class="letter">C</span><span class="choice-copy"><span class="choice-en">It has paid penalty fees in the past.</span><span class="choice-vi">Công ty từng trả phí phạt.</span></span></button><button class="choice" data-letter="D" type="button">
+<span class="letter">D</span><span class="choice-copy"><span class="choice-en">It recently redesigned its shipping crates.</span><span class="choice-vi">Công ty vừa thiết kế lại thùng vận chuyển.</span></span></button></div>
+<div class="selected-note">Chưa chọn đáp án.</div>
+<div class="answer-panel">
+<div class="answer-title">✓ Đáp án đúng: (B) It makes windows for cars.</div>
+<div class="answer-vi">→ Công ty sản xuất kính/cửa sổ cho ô tô.</div>
+<div class="answer-row"><b>Dẫn chứng:</b> Qualiview là nhà cung cấp “automotive window glass”.</div>
+<div class="answer-row"><b>Giải thích:</b> Kính cửa sổ ô tô là sản phẩm dùng cho xe hơi.</div>
+<div class="tip"><b>Gợi ý chiến lược:</b> Diễn giải cụm “automotive window glass”.</div>
+</div></div>
+<div class="question-block q3" data-correct="A">
+<div class="question-head"><span class="qnum">166</span><span class="q-color-dot"></span></div>
+<div class="question-en">The word “address” in paragraph 2 is closest in meaning to</div>
+<div class="question-vi">Từ “address” ở đoạn 2 gần nghĩa nhất với</div>
+<div class="choices"><button class="choice" data-letter="A" type="button">
+<span class="letter">A</span><span class="choice-copy"><span class="choice-en">respond to</span><span class="choice-vi">xử lý / phản hồi</span></span></button><button class="choice" data-letter="B" type="button">
+<span class="letter">B</span><span class="choice-copy"><span class="choice-en">think about</span><span class="choice-vi">suy nghĩ về</span></span></button><button class="choice" data-letter="C" type="button">
+<span class="letter">C</span><span class="choice-copy"><span class="choice-en">greet</span><span class="choice-vi">chào hỏi</span></span></button><button class="choice" data-letter="D" type="button">
+<span class="letter">D</span><span class="choice-copy"><span class="choice-en">deliver</span><span class="choice-vi">giao hàng</span></span></button></div>
+<div class="selected-note">Chưa chọn đáp án.</div>
+<div class="answer-panel">
+<div class="answer-title">✓ Đáp án đúng: (A) respond to</div>
+<div class="answer-vi">→ xử lý / phản hồi</div>
+<div class="answer-row"><b>Dẫn chứng:</b> “address your concerns” nghĩa là xử lý/giải đáp những lo ngại.</div>
+<div class="answer-row"><b>Giải thích:</b> Trong ngữ cảnh này, “address” là phản hồi và tìm cách giải quyết vấn đề.</div>
+<div class="tip"><b>Gợi ý chiến lược:</b> Không dùng nghĩa “địa chỉ”; đọc danh từ đứng sau là “concerns”.</div>
+</div></div>
+<div class="question-block q4" data-correct="C">
+<div class="question-head"><span class="qnum">167</span><span class="q-color-dot"></span></div>
+<div class="question-en">When is Mr. Hagel available next week?</div>
+<div class="question-vi">Ông Hagel rảnh vào thời gian nào tuần tới?</div>
+<div class="choices"><button class="choice" data-letter="A" type="button">
+<span class="letter">A</span><span class="choice-copy"><span class="choice-en">On Monday morning</span><span class="choice-vi">Sáng thứ Hai</span></span></button><button class="choice" data-letter="B" type="button">
+<span class="letter">B</span><span class="choice-copy"><span class="choice-en">On Tuesday afternoon</span><span class="choice-vi">Chiều thứ Ba</span></span></button><button class="choice" data-letter="C" type="button">
+<span class="letter">C</span><span class="choice-copy"><span class="choice-en">On Wednesday morning</span><span class="choice-vi">Sáng thứ Tư</span></span></button><button class="choice" data-letter="D" type="button">
+<span class="letter">D</span><span class="choice-copy"><span class="choice-en">On Thursday afternoon</span><span class="choice-vi">Chiều thứ Năm</span></span></button></div>
+<div class="selected-note">Chưa chọn đáp án.</div>
+<div class="answer-panel">
+<div class="answer-title">✓ Đáp án đúng: (C) On Wednesday morning</div>
+<div class="answer-vi">→ Sáng thứ Tư</div>
+<div class="answer-row"><b>Dẫn chứng:</b> Ông có thể họp trước 11 giờ sáng thứ Tư hoặc thứ Năm.</div>
+<div class="answer-row"><b>Giải thích:</b> “Before 11:00 A.M. on Wednesday” khớp với sáng thứ Tư.</div>
+<div class="tip"><b>Gợi ý chiến lược:</b> Đối chiếu ngày và giới hạn thời gian “before 11:00 A.M.”.</div>
+</div></div></div></div></div>
+
+</section>
+<section class="exercise-card" id="p168">
+<div class="card-top"><div><span class="exercise-badge">Questions 168–171</span><h2>Shipping Disruptions</h2><div class="doc-type">Article / Bài báo</div></div><div class="legend"><span class="legend-chip q1">Câu 168</span><span class="legend-chip q2">Câu 169</span><span class="legend-chip q3">Câu 170</span><span class="legend-chip q4">Câu 171</span></div></div>
+<div class="action-row">
+<button class="action key-btn" type="button">🔑 Hiện từ khóa</button>
+<button class="action vi-btn" type="button">🇻🇳 Hiện bản dịch</button>
+<button class="action answer-btn" type="button">✓ Hiện đáp án &amp; giải thích</button>
+</div>
+<div class="two-column-layout"><div class="reading-column"><div class="reading-grid">
+<div class="passage-panel"><div class="panel-label">BÀI ĐỌC / READING PASSAGE</div><div class="passage-text">
+<div class="doc"><h3>Shipping Disruptions</h3>
+<p><b>SINGAPORE (6 June)</b>—Recently, demand for international freight space has been outpacing the availability of <span class="hl q1">shipping containers. This container shortage</span> has led to higher costs for goods being shipped out of Asian ports. A drop in the production of steel, the raw material that containers are made from, has further complicated the situation. — [1] —.</p>
+<p>Some exporters have considered the more expensive option of air freight, but companies are still faced with a difficult choice. — [2] —. They must either ask customers to accept shipment delays, or substantially raise customer prices to cover expedited shipping. Either way, suppliers risk triggering customer dissatisfaction.</p>
+<p>“We are working with business partners, investors, and government officials to discuss solutions,” said Henry Lam, a spokesperson for QET Group. — [3] —. “It’s going to take <span class="hl q2">total cooperation of all stakeholders</span> to find a solution.”</p>
+<p>Not all companies are suffering, though. For example, Fezker, the producer of <span class="hl q3">athletic apparel and footwear</span>, has implemented strategies to better overcome this situation. Fezker has refocused its efforts away from exports to western countries and toward expanding its domestic and regional markets. <span class="hl q4">— [4] —.</span></p>
+<p>“We moved quickly, so the shipping container shortage has not caused a significant impact on our profits,” said Fezker CEO Nuwa Lee.</p></div></div></div>
+<div class="translation-panel"><div class="panel-label">BẢN DỊCH TIẾNG VIỆT</div><div class="translation-text">
+<div class="doc"><h3>Gián đoạn vận chuyển</h3>
+<p>Nhu cầu không gian vận tải quốc tế gần đây tăng nhanh hơn lượng container hiện có. Tình trạng thiếu container làm tăng chi phí hàng xuất từ các cảng châu Á. Việc giảm sản xuất thép, nguyên liệu làm container, càng khiến tình hình phức tạp.</p>
+<p>Một số nhà xuất khẩu cân nhắc vận tải hàng không đắt hơn, nhưng vẫn phải lựa chọn: để khách chấp nhận giao hàng chậm hoặc tăng giá mạnh để trả chi phí vận chuyển nhanh.</p>
+<p>Henry Lam nói cần hợp tác toàn diện giữa doanh nghiệp, nhà đầu tư và quan chức. Fezker, nhà sản xuất trang phục và giày thể thao, chuyển trọng tâm từ xuất khẩu phương Tây sang thị trường nội địa và khu vực.</p></div></div></div>
+</div></div><div class="question-column"><div class="questions-wrap">
+<div class="question-block q1" data-correct="B">
+<div class="question-head"><span class="qnum">168</span><span class="q-color-dot"></span></div>
+<div class="question-en">What is mentioned about shipping containers?</div>
+<div class="question-vi">Điều gì được đề cập về container vận chuyển?</div>
+<div class="choices"><button class="choice" data-letter="A" type="button">
+<span class="letter">A</span><span class="choice-copy"><span class="choice-en">They come in different sizes.</span><span class="choice-vi">Chúng có nhiều kích cỡ.</span></span></button><button class="choice" data-letter="B" type="button">
+<span class="letter">B</span><span class="choice-copy"><span class="choice-en">They are in short supply.</span><span class="choice-vi">Chúng đang khan hiếm.</span></span></button><button class="choice" data-letter="C" type="button">
+<span class="letter">C</span><span class="choice-copy"><span class="choice-en">They are made from a variety of materials.</span><span class="choice-vi">Chúng được làm từ nhiều vật liệu.</span></span></button><button class="choice" data-letter="D" type="button">
+<span class="letter">D</span><span class="choice-copy"><span class="choice-en">They can be used for long-term storage.</span><span class="choice-vi">Chúng có thể dùng để lưu trữ dài hạn.</span></span></button></div>
+<div class="selected-note">Chưa chọn đáp án.</div>
+<div class="answer-panel">
+<div class="answer-title">✓ Đáp án đúng: (B) They are in short supply.</div>
+<div class="answer-vi">→ Chúng đang khan hiếm.</div>
+<div class="answer-row"><b>Dẫn chứng:</b> Bài viết nêu rõ “container shortage”.</div>
+<div class="answer-row"><b>Giải thích:</b> “Shortage” có nghĩa là thiếu hụt hoặc khan hiếm.</div>
+<div class="tip"><b>Gợi ý chiến lược:</b> Tìm từ đồng nghĩa với “in short supply”.</div>
+</div></div>
+<div class="question-block q2" data-correct="D">
+<div class="question-head"><span class="qnum">169</span><span class="q-color-dot"></span></div>
+<div class="question-en">What does Mr. Lam say is needed to resolve the situation?</div>
+<div class="question-vi">Ông Lam cho rằng cần gì để giải quyết tình hình?</div>
+<div class="choices"><button class="choice" data-letter="A" type="button">
+<span class="letter">A</span><span class="choice-copy"><span class="choice-en">A sharp increase in the number of customers</span><span class="choice-vi">Tăng mạnh số khách hàng</span></span></button><button class="choice" data-letter="B" type="button">
+<span class="letter">B</span><span class="choice-copy"><span class="choice-en">A relaxation of government restrictions</span><span class="choice-vi">Nới lỏng quy định chính phủ</span></span></button><button class="choice" data-letter="C" type="button">
+<span class="letter">C</span><span class="choice-copy"><span class="choice-en">The development of new technologies</span><span class="choice-vi">Phát triển công nghệ mới</span></span></button><button class="choice" data-letter="D" type="button">
+<span class="letter">D</span><span class="choice-copy"><span class="choice-en">Communication between affected groups</span><span class="choice-vi">Trao đổi giữa các nhóm liên quan</span></span></button></div>
+<div class="selected-note">Chưa chọn đáp án.</div>
+<div class="answer-panel">
+<div class="answer-title">✓ Đáp án đúng: (D) Communication between affected groups</div>
+<div class="answer-vi">→ Trao đổi giữa các nhóm liên quan</div>
+<div class="answer-row"><b>Dẫn chứng:</b> Ông nói cần hợp tác của tất cả các bên liên quan và đang thảo luận giải pháp.</div>
+<div class="answer-row"><b>Giải thích:</b> Hợp tác/thảo luận giữa các bên tương ứng với giao tiếp giữa các nhóm bị ảnh hưởng.</div>
+<div class="tip"><b>Gợi ý chiến lược:</b> Diễn giải “cooperation of all stakeholders”.</div>
+</div></div>
+<div class="question-block q3" data-correct="B">
+<div class="question-head"><span class="qnum">170</span><span class="q-color-dot"></span></div>
+<div class="question-en">What type of clothing does Fezker produce?</div>
+<div class="question-vi">Fezker sản xuất loại quần áo nào?</div>
+<div class="choices"><button class="choice" data-letter="A" type="button">
+<span class="letter">A</span><span class="choice-copy"><span class="choice-en">Rain jackets</span><span class="choice-vi">Áo mưa</span></span></button><button class="choice" data-letter="B" type="button">
+<span class="letter">B</span><span class="choice-copy"><span class="choice-en">Sportswear</span><span class="choice-vi">Trang phục thể thao</span></span></button><button class="choice" data-letter="C" type="button">
+<span class="letter">C</span><span class="choice-copy"><span class="choice-en">Business suits</span><span class="choice-vi">Bộ vest công sở</span></span></button><button class="choice" data-letter="D" type="button">
+<span class="letter">D</span><span class="choice-copy"><span class="choice-en">Work uniforms</span><span class="choice-vi">Đồng phục lao động</span></span></button></div>
+<div class="selected-note">Chưa chọn đáp án.</div>
+<div class="answer-panel">
+<div class="answer-title">✓ Đáp án đúng: (B) Sportswear</div>
+<div class="answer-vi">→ Trang phục thể thao</div>
+<div class="answer-row"><b>Dẫn chứng:</b> Fezker sản xuất “athletic apparel and footwear”.</div>
+<div class="answer-row"><b>Giải thích:</b> “Athletic apparel” tương đương trang phục thể thao.</div>
+<div class="tip"><b>Gợi ý chiến lược:</b> Tìm từ đồng nghĩa với “athletic apparel”.</div>
+</div></div>
+<div class="question-block q4" data-correct="D">
+<div class="question-head"><span class="qnum">171</span><span class="q-color-dot"></span></div>
+<div class="question-en">Where does “These markets are supplied using more readily available truck and train transportation.” best belong?</div>
+<div class="question-vi">Câu về việc các thị trường này được cung ứng bằng xe tải và tàu hỏa phù hợp nhất ở đâu?</div>
+<div class="choices"><button class="choice" data-letter="A" type="button">
+<span class="letter">A</span><span class="choice-copy"><span class="choice-en">[1]</span><span class="choice-vi">Vị trí [1]</span></span></button><button class="choice" data-letter="B" type="button">
+<span class="letter">B</span><span class="choice-copy"><span class="choice-en">[2]</span><span class="choice-vi">Vị trí [2]</span></span></button><button class="choice" data-letter="C" type="button">
+<span class="letter">C</span><span class="choice-copy"><span class="choice-en">[3]</span><span class="choice-vi">Vị trí [3]</span></span></button><button class="choice" data-letter="D" type="button">
+<span class="letter">D</span><span class="choice-copy"><span class="choice-en">[4]</span><span class="choice-vi">Vị trí [4]</span></span></button></div>
+<div class="selected-note">Chưa chọn đáp án.</div>
+<div class="answer-panel">
+<div class="answer-title">✓ Đáp án đúng: (D) [4]</div>
+<div class="answer-vi">→ Vị trí [4]</div>
+<div class="answer-row"><b>Dẫn chứng:</b> Trước [4] nói về thị trường nội địa và khu vực; “These markets” chỉ chính các thị trường đó.</div>
+<div class="answer-row"><b>Giải thích:</b> Câu bổ sung lý do các thị trường nội địa/khu vực ít phụ thuộc container đường biển.</div>
+<div class="tip"><b>Gợi ý chiến lược:</b> Xác định danh từ mà “These markets” thay thế.</div>
+</div></div></div></div></div>
+
+</section>
+<section class="exercise-card" id="p172">
+<div class="card-top"><div><span class="exercise-badge">Questions 172–175</span><h2>Project Status Chat</h2><div class="doc-type">Online chat / Trò chuyện trực tuyến</div></div><div class="legend"><span class="legend-chip q1">Câu 172</span><span class="legend-chip q2">Câu 173</span><span class="legend-chip q3">Câu 174</span><span class="legend-chip q4">Câu 175</span></div></div>
+<div class="action-row">
+<button class="action key-btn" type="button">🔑 Hiện từ khóa</button>
+<button class="action vi-btn" type="button">🇻🇳 Hiện bản dịch</button>
+<button class="action answer-btn" type="button">✓ Hiện đáp án &amp; giải thích</button>
+</div>
+<div class="two-column-layout"><div class="reading-column"><div class="reading-grid">
+<div class="passage-panel"><div class="panel-label">BÀI ĐỌC / READING PASSAGE</div><div class="passage-text">
+<div class="doc messages">
+<p><b>Gary Wendel (7:40 A.M.)</b><br/>Good morning, team. Can you share the <span class="hl q2">current status of your projects</span>, please?</p>
+<p><b>Jing Yu (7:42 A.M.)</b><br/>I met with the client last week to confirm the start date for Phase B of the Palisade project.</p>
+<p><b>Robbie Zuniga (7:43 A.M.)</b><br/>I am headed to the <span class="hl q1">job site</span> now for the Riverview project. The rain last week delayed <span class="hl q1">pouring the concrete for the sidewalks</span>.</p>
+<p><b>Jing Yu (7:46 A.M.)</b><br/>We will break ground in March and plan to have the building completed by November.</p>
+<p><b>Gary Wendel (7:50 A.M.)</b><br/>Robbie, let me know what you find out about the site conditions.</p>
+<p><b>Robbie Zuniga (7:55 A.M.)</b><br/>I’m meeting Nathan at the site this morning, so I’ll get his opinion on when we can pour the concrete. The rest of the project is on hold until we can do this.</p>
+<p><b>Gary Wendel (7:57 A.M.)</b><br/><span class="hl q4">Keep me posted.</span> The Riverview project is already <span class="hl q3">behind schedule because of equipment problems and late delivery of building materials</span>.</p>
+<p><b>Robbie Zuniga (7:58 A.M.)</b><br/><span class="hl q4">Will do.</span></p></div></div></div>
+<div class="translation-panel"><div class="panel-label">BẢN DỊCH TIẾNG VIỆT</div><div class="translation-text">
+<div class="doc messages">
+<p>Gary yêu cầu cả nhóm cập nhật tình trạng dự án.</p>
+<p>Jing xác nhận giai đoạn B của dự án Palisade sẽ khởi công tháng Ba và hoàn thành vào tháng Mười Một.</p>
+<p>Robbie đến công trường Riverview; mưa làm chậm việc đổ bê tông vỉa hè. Anh sẽ gặp Nathan để đánh giá điều kiện. Dự án đã chậm do vấn đề thiết bị và giao vật liệu muộn.</p>
+<p>Gary yêu cầu Robbie tiếp tục cập nhật; Robbie đồng ý.</p></div></div></div>
+</div></div><div class="question-column"><div class="questions-wrap">
+<div class="question-block q1" data-correct="A">
+<div class="question-head"><span class="qnum">172</span><span class="q-color-dot"></span></div>
+<div class="question-en">In what industry do the writers most likely work?</div>
+<div class="question-vi">Những người viết nhiều khả năng làm trong ngành nào?</div>
+<div class="choices"><button class="choice" data-letter="A" type="button">
+<span class="letter">A</span><span class="choice-copy"><span class="choice-en">Construction</span><span class="choice-vi">Xây dựng</span></span></button><button class="choice" data-letter="B" type="button">
+<span class="letter">B</span><span class="choice-copy"><span class="choice-en">Energy</span><span class="choice-vi">Năng lượng</span></span></button><button class="choice" data-letter="C" type="button">
+<span class="letter">C</span><span class="choice-copy"><span class="choice-en">Manufacturing</span><span class="choice-vi">Sản xuất</span></span></button><button class="choice" data-letter="D" type="button">
+<span class="letter">D</span><span class="choice-copy"><span class="choice-en">Travel</span><span class="choice-vi">Du lịch</span></span></button></div>
+<div class="selected-note">Chưa chọn đáp án.</div>
+<div class="answer-panel">
+<div class="answer-title">✓ Đáp án đúng: (A) Construction</div>
+<div class="answer-vi">→ Xây dựng</div>
+<div class="answer-row"><b>Dẫn chứng:</b> Họ nói về công trường, đổ bê tông, tòa nhà và vật liệu xây dựng.</div>
+<div class="answer-row"><b>Giải thích:</b> Các thuật ngữ đều thuộc lĩnh vực xây dựng.</div>
+<div class="tip"><b>Gợi ý chiến lược:</b> Nhận diện nhóm từ vựng nghề nghiệp xuất hiện nhiều lần.</div>
+</div></div>
+<div class="question-block q2" data-correct="C">
+<div class="question-head"><span class="qnum">173</span><span class="q-color-dot"></span></div>
+<div class="question-en">Why did Mr. Wendel begin the discussion?</div>
+<div class="question-vi">Vì sao ông Wendel bắt đầu cuộc thảo luận?</div>
+<div class="choices"><button class="choice" data-letter="A" type="button">
+<span class="letter">A</span><span class="choice-copy"><span class="choice-en">To plan a client meeting</span><span class="choice-vi">Lên kế hoạch họp khách hàng</span></span></button><button class="choice" data-letter="B" type="button">
+<span class="letter">B</span><span class="choice-copy"><span class="choice-en">To discuss a weather forecast</span><span class="choice-vi">Thảo luận dự báo thời tiết</span></span></button><button class="choice" data-letter="C" type="button">
+<span class="letter">C</span><span class="choice-copy"><span class="choice-en">To obtain an update on some work</span><span class="choice-vi">Nhận cập nhật về một số công việc</span></span></button><button class="choice" data-letter="D" type="button">
+<span class="letter">D</span><span class="choice-copy"><span class="choice-en">To change the start date of an event</span><span class="choice-vi">Thay đổi ngày bắt đầu sự kiện</span></span></button></div>
+<div class="selected-note">Chưa chọn đáp án.</div>
+<div class="answer-panel">
+<div class="answer-title">✓ Đáp án đúng: (C) To obtain an update on some work</div>
+<div class="answer-vi">→ Nhận cập nhật về một số công việc</div>
+<div class="answer-row"><b>Dẫn chứng:</b> Ông hỏi “current status of your projects”.</div>
+<div class="answer-row"><b>Giải thích:</b> Ông muốn nhận báo cáo tiến độ của các dự án.</div>
+<div class="tip"><b>Gợi ý chiến lược:</b> Đọc câu mở đầu của cuộc trò chuyện.</div>
+</div></div>
+<div class="question-block q3" data-correct="A">
+<div class="question-head"><span class="qnum">174</span><span class="q-color-dot"></span></div>
+<div class="question-en">What is indicated about the Riverview project?</div>
+<div class="question-vi">Điều gì được cho biết về dự án Riverview?</div>
+<div class="choices"><button class="choice" data-letter="A" type="button">
+<span class="letter">A</span><span class="choice-copy"><span class="choice-en">It has had several delays.</span><span class="choice-vi">Dự án đã gặp nhiều lần trì hoãn.</span></span></button><button class="choice" data-letter="B" type="button">
+<span class="letter">B</span><span class="choice-copy"><span class="choice-en">It is being managed by Ms. Yu.</span><span class="choice-vi">Dự án do bà Yu quản lý.</span></span></button><button class="choice" data-letter="C" type="button">
+<span class="letter">C</span><span class="choice-copy"><span class="choice-en">It will be completed in November.</span><span class="choice-vi">Dự án sẽ hoàn thành tháng Mười Một.</span></span></button><button class="choice" data-letter="D" type="button">
+<span class="letter">D</span><span class="choice-copy"><span class="choice-en">Its clients are happy with the progress.</span><span class="choice-vi">Khách hàng hài lòng với tiến độ.</span></span></button></div>
+<div class="selected-note">Chưa chọn đáp án.</div>
+<div class="answer-panel">
+<div class="answer-title">✓ Đáp án đúng: (A) It has had several delays.</div>
+<div class="answer-vi">→ Dự án đã gặp nhiều lần trì hoãn.</div>
+<div class="answer-row"><b>Dẫn chứng:</b> Mưa, vấn đề thiết bị và giao vật liệu muộn đều làm dự án chậm.</div>
+<div class="answer-row"><b>Giải thích:</b> Có nhiều nguyên nhân trì hoãn khác nhau, nên dự án đã gặp nhiều lần chậm tiến độ.</div>
+<div class="tip"><b>Gợi ý chiến lược:</b> Đếm các nguyên nhân gây chậm được nêu.</div>
+</div></div>
+<div class="question-block q4" data-correct="D">
+<div class="question-head"><span class="qnum">175</span><span class="q-color-dot"></span></div>
+<div class="question-en">What does Mr. Zuniga most likely mean by “Will do”?</div>
+<div class="question-vi">Ông Zuniga muốn nói gì bằng “Will do”?</div>
+<div class="choices"><button class="choice" data-letter="A" type="button">
+<span class="letter">A</span><span class="choice-copy"><span class="choice-en">He will revise a delivery schedule.</span><span class="choice-vi">Anh sẽ sửa lịch giao hàng.</span></span></button><button class="choice" data-letter="B" type="button">
+<span class="letter">B</span><span class="choice-copy"><span class="choice-en">He will purchase more equipment.</span><span class="choice-vi">Anh sẽ mua thêm thiết bị.</span></span></button><button class="choice" data-letter="C" type="button">
+<span class="letter">C</span><span class="choice-copy"><span class="choice-en">He will hire workers to help at a site.</span><span class="choice-vi">Anh sẽ thuê thêm nhân công.</span></span></button><button class="choice" data-letter="D" type="button">
+<span class="letter">D</span><span class="choice-copy"><span class="choice-en">He will share the outcome of a meeting.</span><span class="choice-vi">Anh sẽ chia sẻ kết quả cuộc gặp.</span></span></button></div>
+<div class="selected-note">Chưa chọn đáp án.</div>
+<div class="answer-panel">
+<div class="answer-title">✓ Đáp án đúng: (D) He will share the outcome of a meeting.</div>
+<div class="answer-vi">→ Anh sẽ chia sẻ kết quả cuộc gặp.</div>
+<div class="answer-row"><b>Dẫn chứng:</b> Gary nói “Keep me posted” sau khi Robbie nói sẽ gặp Nathan.</div>
+<div class="answer-row"><b>Giải thích:</b> Robbie đồng ý cập nhật kết quả cuộc gặp/đánh giá công trường.</div>
+<div class="tip"><b>Gợi ý chiến lược:</b> Xác định yêu cầu ngay trước câu “Will do”.</div>
+</div></div></div></div></div>
+
+</section>
+<section class="exercise-card" id="p176">
+<div class="card-top"><div><span class="exercise-badge">Questions 176–180</span><h2>Ice-Cream Taste Test</h2><div class="doc-type">E-mail and survey / E-mail và khảo sát</div></div><div class="legend"><span class="legend-chip q1">Câu 176</span><span class="legend-chip q2">Câu 177</span><span class="legend-chip q3">Câu 178</span><span class="legend-chip q4">Câu 179</span><span class="legend-chip q5">Câu 180</span></div></div>
+<div class="action-row">
+<button class="action key-btn" type="button">🔑 Hiện từ khóa</button>
+<button class="action vi-btn" type="button">🇻🇳 Hiện bản dịch</button>
+<button class="action answer-btn" type="button">✓ Hiện đáp án &amp; giải thích</button>
+</div>
+<div class="two-column-layout"><div class="reading-column"><div class="reading-grid">
+<div class="passage-panel"><div class="panel-label">BÀI ĐỌC / READING PASSAGE</div><div class="passage-text">
+<div class="multi-doc">
+<div class="doc"><h3>E-mail: Taste-test results</h3>
+<p><b>From:</b> Madalyn Kerluke<br/><b>To:</b> Omar Niklaus; Jay Toncic<br/><b>Date:</b> Friday, 3 February, 2:16 P.M.</p>
+<p>I just received the 24–26 January survey results from Fatior Labs for our new ice-cream taste test. The results are very disappointing. We sent the four flavours that we considered best, but none received high enough ratings to advance. Most reviews were consistent among the <span class="hl q5">92 taste-test participants in our target market of consumers ages 25 through 40</span>.</p>
+<p>It’s not a big problem if a product gets low scores in colour in the testing phase, since <span class="hl q1">we can easily adjust that in the laboratory</span>. But we should never send samples that score lower than 3 in taste.</p>
+<p><span class="hl q2">I would like to meet at 9 A.M. on Monday (6 February)</span> to figure out how to proceed. There is one flavour we may be able to work with if we make a few adjustments. We also need to get new flavours to Fatior Labs by 1 March if we are going to get a new ice cream on Preston Grocers’ freezer shelves by the beginning of June.</p></div>
+<div class="doc"><h3>Fatior Labs Consumer Taste-Testing Survey</h3>
+<p><b>Date:</b> 24 January<br/><b>Company:</b> Karabel Industries<br/><b>Participant number:</b> 54</p>
+<table><tr><th>Flavour</th><th>Taste</th><th>Texture</th><th>Sweetness</th><th>Colour</th></tr>
+<tr><td>Lemon</td><td>2</td><td>3</td><td>2</td><td>4</td></tr>
+<tr><td>Mango</td><td>3</td><td>3</td><td>2</td><td>1</td></tr>
+<tr><td>Salted Caramel</td><td>2</td><td>1</td><td>1</td><td>5</td></tr>
+<tr class="hl q4"><td>Peanut Brittle</td><td>3</td><td>4</td><td>2</td><td>2</td></tr></table>
+<p><b>Comments:</b> The fruit-flavoured ice creams were surprisingly sour. I did not care for them at all. <span class="hl q4">I think the Peanut Brittle has the most potential</span>, but it’s missing something. Adding chocolate swirls or brownie bits would make it a winner.</p></div></div></div></div>
+<div class="translation-panel"><div class="panel-label">BẢN DỊCH TIẾNG VIỆT</div><div class="translation-text">
+<div class="multi-doc"><div class="doc">
+<p>Kết quả thử bốn hương vị kem mới rất đáng thất vọng; không hương vị nào đủ điểm để sang giai đoạn tiếp theo. Khảo sát gồm 92 người trong thị trường mục tiêu 25–40 tuổi.</p>
+<p>Điểm màu sắc thấp có thể dễ dàng điều chỉnh trong phòng thí nghiệm, nhưng điểm hương vị dưới 3 là không chấp nhận được. Nhóm sẽ họp lúc 9 giờ sáng thứ Hai để quyết định bước tiếp theo và có thể điều chỉnh một hương vị. Các mẫu mới phải đến Fatior Labs trước ngày 1 tháng 3.</p></div>
+<div class="doc"><p>Người tham gia số 54 chấm bốn hương vị. Người này thấy kem trái cây quá chua và cho rằng Peanut Brittle có tiềm năng nhất, có thể cải thiện bằng sô-cô-la hoặc bánh brownie.</p></div></div></div></div>
+</div></div><div class="question-column"><div class="questions-wrap">
+<div class="question-block q1" data-correct="B">
+<div class="question-head"><span class="qnum">176</span><span class="q-color-dot"></span></div>
+<div class="question-en">What does the e-mail indicate about Karabel Industries ice cream?</div>
+<div class="question-vi">E-mail cho biết điều gì về kem của Karabel Industries?</div>
+<div class="choices"><button class="choice" data-letter="A" type="button">
+<span class="letter">A</span><span class="choice-copy"><span class="choice-en">It is currently sold in four flavors.</span><span class="choice-vi">Hiện được bán với bốn hương vị.</span></span></button><button class="choice" data-letter="B" type="button">
+<span class="letter">B</span><span class="choice-copy"><span class="choice-en">Its coloring can be changed easily.</span><span class="choice-vi">Màu sắc có thể dễ dàng điều chỉnh.</span></span></button><button class="choice" data-letter="C" type="button">
+<span class="letter">C</span><span class="choice-copy"><span class="choice-en">Its popularity has declined recently.</span><span class="choice-vi">Mức độ phổ biến gần đây giảm.</span></span></button><button class="choice" data-letter="D" type="button">
+<span class="letter">D</span><span class="choice-copy"><span class="choice-en">It is sold in Karabel Industries stores.</span><span class="choice-vi">Được bán trong cửa hàng Karabel Industries.</span></span></button></div>
+<div class="selected-note">Chưa chọn đáp án.</div>
+<div class="answer-panel">
+<div class="answer-title">✓ Đáp án đúng: (B) Its coloring can be changed easily.</div>
+<div class="answer-vi">→ Màu sắc có thể dễ dàng điều chỉnh.</div>
+<div class="answer-row"><b>Dẫn chứng:</b> Màu sắc có thể dễ dàng điều chỉnh trong phòng thí nghiệm.</div>
+<div class="answer-row"><b>Giải thích:</b> E-mail nêu rõ điểm màu thấp không phải vấn đề lớn vì có thể chỉnh màu dễ dàng.</div>
+<div class="tip"><b>Gợi ý chiến lược:</b> Tìm đặc điểm được nói là “not a big problem”.</div>
+</div></div>
+<div class="question-block q2" data-correct="B">
+<div class="question-head"><span class="qnum">177</span><span class="q-color-dot"></span></div>
+<div class="question-en">What does Ms. Kerluke state that she wants to do?</div>
+<div class="question-vi">Bà Kerluke nói muốn làm gì?</div>
+<div class="choices"><button class="choice" data-letter="A" type="button">
+<span class="letter">A</span><span class="choice-copy"><span class="choice-en">Visit a laboratory</span><span class="choice-vi">Đến phòng thí nghiệm</span></span></button><button class="choice" data-letter="B" type="button">
+<span class="letter">B</span><span class="choice-copy"><span class="choice-en">Hold a team meeting</span><span class="choice-vi">Tổ chức cuộc họp nhóm</span></span></button><button class="choice" data-letter="C" type="button">
+<span class="letter">C</span><span class="choice-copy"><span class="choice-en">Contact a grocery store</span><span class="choice-vi">Liên hệ cửa hàng tạp hóa</span></span></button><button class="choice" data-letter="D" type="button">
+<span class="letter">D</span><span class="choice-copy"><span class="choice-en">Write new survey questions</span><span class="choice-vi">Viết câu hỏi khảo sát mới</span></span></button></div>
+<div class="selected-note">Chưa chọn đáp án.</div>
+<div class="answer-panel">
+<div class="answer-title">✓ Đáp án đúng: (B) Hold a team meeting</div>
+<div class="answer-vi">→ Tổ chức cuộc họp nhóm</div>
+<div class="answer-row"><b>Dẫn chứng:</b> Bà muốn gặp cả nhóm lúc 9 giờ sáng thứ Hai.</div>
+<div class="answer-row"><b>Giải thích:</b> Đề nghị gặp để quyết định cách tiến hành là một cuộc họp nhóm.</div>
+<div class="tip"><b>Gợi ý chiến lược:</b> Tìm động từ “meet” và đối tượng nhận e-mail.</div>
+</div></div>
+<div class="question-block q3" data-correct="C">
+<div class="question-head"><span class="qnum">178</span><span class="q-color-dot"></span></div>
+<div class="question-en">What is suggested about Fatior Labs?</div>
+<div class="question-vi">Điều gì được suy ra về Fatior Labs?</div>
+<div class="choices"><button class="choice" data-letter="A" type="button">
+<span class="letter">A</span><span class="choice-copy"><span class="choice-en">It has 92 employees.</span><span class="choice-vi">Có 92 nhân viên.</span></span></button><button class="choice" data-letter="B" type="button">
+<span class="letter">B</span><span class="choice-copy"><span class="choice-en">It manufactures food colorings.</span><span class="choice-vi">Sản xuất phẩm màu thực phẩm.</span></span></button><button class="choice" data-letter="C" type="button">
+<span class="letter">C</span><span class="choice-copy"><span class="choice-en">It will perform another taste test for Karabel Industries.</span><span class="choice-vi">Sẽ tiến hành một đợt thử vị khác cho Karabel Industries.</span></span></button><button class="choice" data-letter="D" type="button">
+<span class="letter">D</span><span class="choice-copy"><span class="choice-en">It supplies ice cream to Preston Grocers.</span><span class="choice-vi">Cung cấp kem cho Preston Grocers.</span></span></button></div>
+<div class="selected-note">Chưa chọn đáp án.</div>
+<div class="answer-panel">
+<div class="answer-title">✓ Đáp án đúng: (C) It will perform another taste test for Karabel Industries.</div>
+<div class="answer-vi">→ Sẽ tiến hành một đợt thử vị khác cho Karabel Industries.</div>
+<div class="answer-row"><b>Dẫn chứng:</b> Karabel phải gửi các hương vị mới đến Fatior Labs trước ngày 1 tháng 3.</div>
+<div class="answer-row"><b>Giải thích:</b> Việc gửi mẫu mới đến phòng thí nghiệm cho thấy Fatior Labs sẽ thử vị lần nữa.</div>
+<div class="tip"><b>Gợi ý chiến lược:</b> Suy ra mục đích của việc gửi các hương vị mới đến phòng thí nghiệm.</div>
+</div></div>
+<div class="question-block q4" data-correct="D">
+<div class="question-head"><span class="qnum">179</span><span class="q-color-dot"></span></div>
+<div class="question-en">What flavor will Karabel Industries most likely make adjustments to?</div>
+<div class="question-vi">Karabel Industries nhiều khả năng sẽ điều chỉnh hương vị nào?</div>
+<div class="choices"><button class="choice" data-letter="A" type="button">
+<span class="letter">A</span><span class="choice-copy"><span class="choice-en">Lemon</span><span class="choice-vi">Chanh</span></span></button><button class="choice" data-letter="B" type="button">
+<span class="letter">B</span><span class="choice-copy"><span class="choice-en">Mango</span><span class="choice-vi">Xoài</span></span></button><button class="choice" data-letter="C" type="button">
+<span class="letter">C</span><span class="choice-copy"><span class="choice-en">Salted Caramel</span><span class="choice-vi">Caramel muối</span></span></button><button class="choice" data-letter="D" type="button">
+<span class="letter">D</span><span class="choice-copy"><span class="choice-en">Peanut Brittle</span><span class="choice-vi">Kẹo đậu phộng giòn</span></span></button></div>
+<div class="selected-note">Chưa chọn đáp án.</div>
+<div class="answer-panel">
+<div class="answer-title">✓ Đáp án đúng: (D) Peanut Brittle</div>
+<div class="answer-vi">→ Kẹo đậu phộng giòn</div>
+<div class="answer-row"><b>Dẫn chứng:</b> Người khảo sát nói Peanut Brittle có tiềm năng nhất và đề xuất cách cải thiện.</div>
+<div class="answer-row"><b>Giải thích:</b> Đây là hương vị duy nhất được đánh giá có tiềm năng để tiếp tục điều chỉnh.</div>
+<div class="tip"><b>Gợi ý chiến lược:</b> Đọc nhận xét cuối biểu mẫu, không chỉ nhìn điểm số.</div>
+</div></div>
+<div class="question-block q5" data-correct="B">
+<div class="question-head"><span class="qnum">180</span><span class="q-color-dot"></span></div>
+<div class="question-en">What can be concluded about participant number 54?</div>
+<div class="question-vi">Có thể kết luận gì về người tham gia số 54?</div>
+<div class="choices"><button class="choice" data-letter="A" type="button">
+<span class="letter">A</span><span class="choice-copy"><span class="choice-en">The participant purchased several containers of ice cream.</span><span class="choice-vi">Người này đã mua nhiều hộp kem.</span></span></button><button class="choice" data-letter="B" type="button">
+<span class="letter">B</span><span class="choice-copy"><span class="choice-en">The participant is between the ages of 25 and 40.</span><span class="choice-vi">Người này từ 25 đến 40 tuổi.</span></span></button><button class="choice" data-letter="C" type="button">
+<span class="letter">C</span><span class="choice-copy"><span class="choice-en">The participant regularly takes consumer surveys.</span><span class="choice-vi">Người này thường xuyên tham gia khảo sát.</span></span></button><button class="choice" data-letter="D" type="button">
+<span class="letter">D</span><span class="choice-copy"><span class="choice-en">The participant prefers fruit-flavored ice cream.</span><span class="choice-vi">Người này thích kem hương trái cây.</span></span></button></div>
+<div class="selected-note">Chưa chọn đáp án.</div>
+<div class="answer-panel">
+<div class="answer-title">✓ Đáp án đúng: (B) The participant is between the ages of 25 and 40.</div>
+<div class="answer-vi">→ Người này từ 25 đến 40 tuổi.</div>
+<div class="answer-row"><b>Dẫn chứng:</b> Tất cả 92 người tham gia thuộc thị trường mục tiêu 25–40 tuổi.</div>
+<div class="answer-row"><b>Giải thích:</b> Người số 54 là một trong 92 người tham gia nên thuộc độ tuổi mục tiêu.</div>
+<div class="tip"><b>Gợi ý chiến lược:</b> Kết nối thông tin chung về nhóm khảo sát với số người tham gia cụ thể.</div>
+</div></div></div></div></div>
+
+</section>
+<section class="exercise-card" id="p181">
+<div class="card-top"><div><span class="exercise-badge">Questions 181–185</span><h2>Create Great Copywriter Position</h2><div class="doc-type">Web page and letter / Trang web và thư</div></div><div class="legend"><span class="legend-chip q1">Câu 181</span><span class="legend-chip q2">Câu 182</span><span class="legend-chip q3">Câu 183</span><span class="legend-chip q4">Câu 184</span><span class="legend-chip q5">Câu 185</span></div></div>
+<div class="action-row">
+<button class="action key-btn" type="button">🔑 Hiện từ khóa</button>
+<button class="action vi-btn" type="button">🇻🇳 Hiện bản dịch</button>
+<button class="action answer-btn" type="button">✓ Hiện đáp án &amp; giải thích</button>
+</div>
+<div class="two-column-layout"><div class="reading-column"><div class="reading-grid">
+<div class="passage-panel"><div class="panel-label">BÀI ĐỌC / READING PASSAGE</div><div class="passage-text">
+<div class="multi-doc">
+<div class="doc"><h3>Create Great — Copywriter Opening</h3>
+<p>Create Great, an Ontario-based creative agency with global fashion clients, is seeking a copywriter passionate about fashion, familiar with market trends, and comfortable with digital tools.</p>
+<p>The ideal candidate works well in a fast-paced international team. The copywriter will collaborate with the creative team to develop brand strategies that <span class="hl q2">suit customer needs</span> and with the marketing team on publicity campaigns. <span class="hl q1">As remote work is permitted for copywriters, residence in Canada is not required.</span></p>
+<p>Send a cover letter and résumé to Fran Benjamin. <span class="hl q3">Application deadline: August 5.</span></p></div>
+<div class="doc"><h3>Letter from Annie Smith</h3>
+<p><b>Date:</b> <span class="hl q3">August 6</span></p>
+<p>Dear Ms. Benjamin,</p>
+<p>I am writing to apply for the copywriter position. As an expert fashion designer who also has writing experience, I believe I would be a valuable addition. Enclosed is my résumé.</p>
+<p>I have a decade of experience as the lead designer for women’s collections at MODA. <span class="hl q4">I oversee the design production process from initial market research to finished product.</span></p>
+<p>For the last five years, I have maintained <span class="hl q5">my own blog</span>. My posts focus on trends in women’s fashion and sustainable clothing and cosmetics. The blog has attracted paying advertisers and over 15,000 followers. Visit <span class="hl q5">www.medesheen.com</span> for examples of my writing.</p></div></div></div></div>
+<div class="translation-panel"><div class="panel-label">BẢN DỊCH TIẾNG VIỆT</div><div class="translation-text">
+<div class="multi-doc"><div class="doc">
+<p>Create Great tuyển người viết quảng cáo am hiểu thời trang, xu hướng thị trường và công cụ số. Người được tuyển làm việc với nhóm sáng tạo và marketing; có thể làm việc từ xa nên không bắt buộc sống tại Canada. Hạn nộp hồ sơ là ngày 5 tháng 8.</p></div>
+<div class="doc"><p>Annie Smith gửi thư ngày 6 tháng 8. Bà là nhà thiết kế thời trang có kinh nghiệm viết, đã làm trưởng thiết kế tại MODA mười năm và quản lý quá trình từ nghiên cứu thị trường đến sản phẩm hoàn thiện. Bà còn duy trì blog Medesheen về thời trang nữ và tính bền vững.</p></div></div></div></div>
+</div></div><div class="question-column"><div class="questions-wrap">
+<div class="question-block q1" data-correct="A">
+<div class="question-head"><span class="qnum">181</span><span class="q-color-dot"></span></div>
+<div class="question-en">According to the Web page, what will the job recipient be able to do?</div>
+<div class="question-vi">Theo trang web, người được tuyển có thể làm gì?</div>
+<div class="choices"><button class="choice" data-letter="A" type="button">
+<span class="letter">A</span><span class="choice-copy"><span class="choice-en">Work remotely</span><span class="choice-vi">Làm việc từ xa</span></span></button><button class="choice" data-letter="B" type="button">
+<span class="letter">B</span><span class="choice-copy"><span class="choice-en">Manage a team</span><span class="choice-vi">Quản lý một nhóm</span></span></button><button class="choice" data-letter="C" type="button">
+<span class="letter">C</span><span class="choice-copy"><span class="choice-en">Travel internationally</span><span class="choice-vi">Đi công tác quốc tế</span></span></button><button class="choice" data-letter="D" type="button">
+<span class="letter">D</span><span class="choice-copy"><span class="choice-en">Relocate to Canada</span><span class="choice-vi">Chuyển đến Canada</span></span></button></div>
+<div class="selected-note">Chưa chọn đáp án.</div>
+<div class="answer-panel">
+<div class="answer-title">✓ Đáp án đúng: (A) Work remotely</div>
+<div class="answer-vi">→ Làm việc từ xa</div>
+<div class="answer-row"><b>Dẫn chứng:</b> Trang web nói làm việc từ xa được phép.</div>
+<div class="answer-row"><b>Giải thích:</b> “Remote work is permitted” trực tiếp tương ứng với “work remotely”.</div>
+<div class="tip"><b>Gợi ý chiến lược:</b> Tìm quyền lợi/điều kiện làm việc được nêu rõ.</div>
+</div></div>
+<div class="question-block q2" data-correct="D">
+<div class="question-head"><span class="qnum">182</span><span class="q-color-dot"></span></div>
+<div class="question-en">The word “suit” is closest in meaning to</div>
+<div class="question-vi">Từ “suit” gần nghĩa nhất với</div>
+<div class="choices"><button class="choice" data-letter="A" type="button">
+<span class="letter">A</span><span class="choice-copy"><span class="choice-en">adapt</span><span class="choice-vi">điều chỉnh</span></span></button><button class="choice" data-letter="B" type="button">
+<span class="letter">B</span><span class="choice-copy"><span class="choice-en">determine</span><span class="choice-vi">xác định</span></span></button><button class="choice" data-letter="C" type="button">
+<span class="letter">C</span><span class="choice-copy"><span class="choice-en">invest</span><span class="choice-vi">đầu tư</span></span></button><button class="choice" data-letter="D" type="button">
+<span class="letter">D</span><span class="choice-copy"><span class="choice-en">satisfy</span><span class="choice-vi">đáp ứng</span></span></button></div>
+<div class="selected-note">Chưa chọn đáp án.</div>
+<div class="answer-panel">
+<div class="answer-title">✓ Đáp án đúng: (D) satisfy</div>
+<div class="answer-vi">→ đáp ứng</div>
+<div class="answer-row"><b>Dẫn chứng:</b> “brand strategies that suit customer needs”.</div>
+<div class="answer-row"><b>Giải thích:</b> “Suit needs” nghĩa là phù hợp hoặc đáp ứng nhu cầu.</div>
+<div class="tip"><b>Gợi ý chiến lược:</b> Thay từ vào cụm “customer needs” để chọn nghĩa tự nhiên.</div>
+</div></div>
+<div class="question-block q3" data-correct="C">
+<div class="question-head"><span class="qnum">183</span><span class="q-color-dot"></span></div>
+<div class="question-en">What is indicated about Ms. Smith?</div>
+<div class="question-vi">Điều gì được cho biết về bà Smith?</div>
+<div class="choices"><button class="choice" data-letter="A" type="button">
+<span class="letter">A</span><span class="choice-copy"><span class="choice-en">She has already met Ms. Benjamin.</span><span class="choice-vi">Bà đã gặp bà Benjamin.</span></span></button><button class="choice" data-letter="B" type="button">
+<span class="letter">B</span><span class="choice-copy"><span class="choice-en">She has worked as a copywriter.</span><span class="choice-vi">Bà từng làm người viết quảng cáo.</span></span></button><button class="choice" data-letter="C" type="button">
+<span class="letter">C</span><span class="choice-copy"><span class="choice-en">She missed an application deadline.</span><span class="choice-vi">Bà đã lỡ hạn nộp đơn.</span></span></button><button class="choice" data-letter="D" type="button">
+<span class="letter">D</span><span class="choice-copy"><span class="choice-en">She forgot to submit a required document.</span><span class="choice-vi">Bà quên nộp tài liệu bắt buộc.</span></span></button></div>
+<div class="selected-note">Chưa chọn đáp án.</div>
+<div class="answer-panel">
+<div class="answer-title">✓ Đáp án đúng: (C) She missed an application deadline.</div>
+<div class="answer-vi">→ Bà đã lỡ hạn nộp đơn.</div>
+<div class="answer-row"><b>Dẫn chứng:</b> Hạn là ngày 5 tháng 8 nhưng thư đề ngày 6 tháng 8.</div>
+<div class="answer-row"><b>Giải thích:</b> Ngày gửi thư sau hạn một ngày cho thấy bà đã bỏ lỡ thời hạn.</div>
+<div class="tip"><b>Gợi ý chiến lược:</b> So sánh ngày trên tin tuyển dụng với ngày trên thư.</div>
+</div></div>
+<div class="question-block q4" data-correct="C">
+<div class="question-head"><span class="qnum">184</span><span class="q-color-dot"></span></div>
+<div class="question-en">What is one of Ms. Smith’s responsibilities at MODA?</div>
+<div class="question-vi">Một trách nhiệm của bà Smith tại MODA là gì?</div>
+<div class="choices"><button class="choice" data-letter="A" type="button">
+<span class="letter">A</span><span class="choice-copy"><span class="choice-en">Hiring fashion designers</span><span class="choice-vi">Tuyển nhà thiết kế</span></span></button><button class="choice" data-letter="B" type="button">
+<span class="letter">B</span><span class="choice-copy"><span class="choice-en">Writing drafts of advertisements</span><span class="choice-vi">Viết bản nháp quảng cáo</span></span></button><button class="choice" data-letter="C" type="button">
+<span class="letter">C</span><span class="choice-copy"><span class="choice-en">Managing a production process</span><span class="choice-vi">Quản lý quy trình sản xuất</span></span></button><button class="choice" data-letter="D" type="button">
+<span class="letter">D</span><span class="choice-copy"><span class="choice-en">Researching sustainable clothing options</span><span class="choice-vi">Nghiên cứu lựa chọn quần áo bền vững</span></span></button></div>
+<div class="selected-note">Chưa chọn đáp án.</div>
+<div class="answer-panel">
+<div class="answer-title">✓ Đáp án đúng: (C) Managing a production process</div>
+<div class="answer-vi">→ Quản lý quy trình sản xuất</div>
+<div class="answer-row"><b>Dẫn chứng:</b> Bà giám sát quá trình thiết kế–sản xuất từ nghiên cứu đến sản phẩm hoàn thiện.</div>
+<div class="answer-row"><b>Giải thích:</b> “Oversee the production process” tương đương quản lý quy trình sản xuất.</div>
+<div class="tip"><b>Gợi ý chiến lược:</b> Tìm động từ mô tả trách nhiệm tại MODA.</div>
+</div></div>
+<div class="question-block q5" data-correct="B">
+<div class="question-head"><span class="qnum">185</span><span class="q-color-dot"></span></div>
+<div class="question-en">What most likely is Medesheen?</div>
+<div class="question-vi">Medesheen nhiều khả năng là gì?</div>
+<div class="choices"><button class="choice" data-letter="A" type="button">
+<span class="letter">A</span><span class="choice-copy"><span class="choice-en">A brand of cosmetics</span><span class="choice-vi">Một nhãn mỹ phẩm</span></span></button><button class="choice" data-letter="B" type="button">
+<span class="letter">B</span><span class="choice-copy"><span class="choice-en">A fashion blog</span><span class="choice-vi">Một blog thời trang</span></span></button><button class="choice" data-letter="C" type="button">
+<span class="letter">C</span><span class="choice-copy"><span class="choice-en">An online magazine</span><span class="choice-vi">Một tạp chí trực tuyến</span></span></button><button class="choice" data-letter="D" type="button">
+<span class="letter">D</span><span class="choice-copy"><span class="choice-en">An advertising agency</span><span class="choice-vi">Một công ty quảng cáo</span></span></button></div>
+<div class="selected-note">Chưa chọn đáp án.</div>
+<div class="answer-panel">
+<div class="answer-title">✓ Đáp án đúng: (B) A fashion blog</div>
+<div class="answer-vi">→ Một blog thời trang</div>
+<div class="answer-row"><b>Dẫn chứng:</b> Bà nói duy trì “my own blog” và đưa địa chỉ Medesheen làm ví dụ bài viết.</div>
+<div class="answer-row"><b>Giải thích:</b> Medesheen là tên/địa chỉ blog về thời trang của bà.</div>
+<div class="tip"><b>Gợi ý chiến lược:</b> Xác định tài liệu mà đường dẫn được dùng để minh họa.</div>
+</div></div></div></div></div>
+
+</section>
+<section class="exercise-card" id="p186">
+<div class="card-top"><div><span class="exercise-badge">Questions 186–190</span><h2>Fowler Office Supplies Order</h2><div class="doc-type">E-mails and receipt / E-mail và biên nhận</div></div><div class="legend"><span class="legend-chip q1">Câu 186</span><span class="legend-chip q2">Câu 187</span><span class="legend-chip q3">Câu 188</span><span class="legend-chip q4">Câu 189</span><span class="legend-chip q5">Câu 190</span></div></div>
+<div class="action-row">
+<button class="action key-btn" type="button">🔑 Hiện từ khóa</button>
+<button class="action vi-btn" type="button">🇻🇳 Hiện bản dịch</button>
+<button class="action answer-btn" type="button">✓ Hiện đáp án &amp; giải thích</button>
+</div>
+<div class="two-column-layout"><div class="reading-column"><div class="reading-grid">
+<div class="passage-panel"><div class="panel-label">BÀI ĐỌC / READING PASSAGE</div><div class="passage-text">
+<div class="multi-doc">
+<div class="doc"><h3>E-mail from Akihito Nakashima</h3>
+<p>Yesterday, I purchased office supplies on your Web site. I received an e-mail receipt, but <span class="hl q1">the costs are not itemized on it</span>. To satisfy a new company policy, I must give my supervisor a receipt with the charges for each item listed separately. Could you e-mail me such a receipt? Finally, can confirmations for future orders possibly be sent to <span class="hl q4">more than one e-mail address</span>?</p></div>
+<div class="doc"><h3>Reply from Cameron Higgins</h3>
+<p>Attached is the receipt you requested. In apology, <span class="hl q2">we will provide you with 10 percent off the total price of your next order</span>.</p>
+<p>I noticed that included in each of your last few orders was an identical order for <span class="hl q3">ten of a particular item</span>. We will reduce the price by 5 percent if you mark this as a recurring order. Check the “Recurring Order” box on the online form.</p>
+<p>Sending receipts to multiple e-mail addresses is not possible now, but <span class="hl q4">I will share the idea with our technical team</span>.</p></div>
+<div class="doc"><h3>Receipt for Order B19849</h3>
+<table><tr><th>Item</th><th>Price</th><th>Quantity</th><th>Total</th></tr>
+<tr class="hl q3"><td>Printer paper</td><td>$8.00/500 sheets</td><td>10</td><td>$80.00</td></tr>
+<tr><td>Toner (black)</td><td>$50.00/cartridge</td><td>1</td><td>$50.00</td></tr>
+<tr><td>Gel pens (blue)</td><td>$5.00/8-pack</td><td>3</td><td>$15.00</td></tr>
+<tr><td>Staples</td><td>$3.50/box</td><td>2</td><td>$7.00</td></tr><tr><th colspan="3">GRAND TOTAL</th><th>$152.00</th></tr></table>
+<p><b>Return Policy:</b> Unopened merchandise may be returned within 60 days. For in-store returns, <span class="hl q5">bring the item and the order number</span> to any Fowler Office Supplies location.</p></div></div></div></div>
+<div class="translation-panel"><div class="panel-label">BẢN DỊCH TIẾNG VIỆT</div><div class="translation-text">
+<div class="multi-doc"><div class="doc">
+<p>Ông Nakashima nhận biên nhận qua e-mail nhưng chi phí không được liệt kê từng món. Chính sách mới của công ty yêu cầu biên nhận chi tiết. Ông cũng hỏi có thể gửi xác nhận đơn hàng đến nhiều địa chỉ e-mail không.</p></div>
+<div class="doc"><p>Fowler gửi biên nhận chi tiết và tặng giảm 10% cho đơn tiếp theo. Công ty nhận thấy nhiều đơn gần đây đều đặt mười đơn vị cùng một mặt hàng và đề nghị đánh dấu đơn hàng định kỳ để được giảm 5%. Ý tưởng gửi biên nhận đến nhiều e-mail sẽ được chuyển cho nhóm kỹ thuật.</p></div>
+<div class="doc"><p>Biên nhận gồm 10 gói giấy in, một hộp mực, ba gói bút gel và hai hộp ghim. Trả hàng tại cửa hàng cần mang món hàng và số đơn hàng.</p></div></div></div></div>
+</div></div><div class="question-column"><div class="questions-wrap">
+<div class="question-block q1" data-correct="C">
+<div class="question-head"><span class="qnum">186</span><span class="q-color-dot"></span></div>
+<div class="question-en">Why did Mr. Nakashima send the e-mail?</div>
+<div class="question-vi">Vì sao ông Nakashima gửi e-mail?</div>
+<div class="choices"><button class="choice" data-letter="A" type="button">
+<span class="letter">A</span><span class="choice-copy"><span class="choice-en">He did not receive an item he ordered.</span><span class="choice-vi">Ông không nhận được món hàng đã đặt.</span></span></button><button class="choice" data-letter="B" type="button">
+<span class="letter">B</span><span class="choice-copy"><span class="choice-en">He was mistakenly charged twice for an item.</span><span class="choice-vi">Ông bị tính tiền hai lần.</span></span></button><button class="choice" data-letter="C" type="button">
+<span class="letter">C</span><span class="choice-copy"><span class="choice-en">He received a receipt that was not detailed enough.</span><span class="choice-vi">Ông nhận biên nhận chưa đủ chi tiết.</span></span></button><button class="choice" data-letter="D" type="button">
+<span class="letter">D</span><span class="choice-copy"><span class="choice-en">He did not get a confirmation e-mail for a purchase.</span><span class="choice-vi">Ông không nhận được e-mail xác nhận mua hàng.</span></span></button></div>
+<div class="selected-note">Chưa chọn đáp án.</div>
+<div class="answer-panel">
+<div class="answer-title">✓ Đáp án đúng: (C) He received a receipt that was not detailed enough.</div>
+<div class="answer-vi">→ Ông nhận biên nhận chưa đủ chi tiết.</div>
+<div class="answer-row"><b>Dẫn chứng:</b> Biên nhận không liệt kê riêng chi phí từng mặt hàng.</div>
+<div class="answer-row"><b>Giải thích:</b> Ông cần một biên nhận chi tiết hơn để đáp ứng chính sách công ty.</div>
+<div class="tip"><b>Gợi ý chiến lược:</b> Tìm vấn đề trực tiếp với biên nhận hiện tại.</div>
+</div></div>
+<div class="question-block q2" data-correct="D">
+<div class="question-head"><span class="qnum">187</span><span class="q-color-dot"></span></div>
+<div class="question-en">What will Mr. Nakashima receive with his next order?</div>
+<div class="question-vi">Ông Nakashima sẽ nhận gì với đơn hàng tiếp theo?</div>
+<div class="choices"><button class="choice" data-letter="A" type="button">
+<span class="letter">A</span><span class="choice-copy"><span class="choice-en">A catalog</span><span class="choice-vi">Một danh mục</span></span></button><button class="choice" data-letter="B" type="button">
+<span class="letter">B</span><span class="choice-copy"><span class="choice-en">A free pen</span><span class="choice-vi">Một cây bút miễn phí</span></span></button><button class="choice" data-letter="C" type="button">
+<span class="letter">C</span><span class="choice-copy"><span class="choice-en">A printed receipt</span><span class="choice-vi">Biên nhận in giấy</span></span></button><button class="choice" data-letter="D" type="button">
+<span class="letter">D</span><span class="choice-copy"><span class="choice-en">A price discount</span><span class="choice-vi">Khoản giảm giá</span></span></button></div>
+<div class="selected-note">Chưa chọn đáp án.</div>
+<div class="answer-panel">
+<div class="answer-title">✓ Đáp án đúng: (D) A price discount</div>
+<div class="answer-vi">→ Khoản giảm giá</div>
+<div class="answer-row"><b>Dẫn chứng:</b> Đơn tiếp theo được giảm 10% tổng giá.</div>
+<div class="answer-row"><b>Giải thích:</b> Giảm 10% là một khoản giảm giá.</div>
+<div class="tip"><b>Gợi ý chiến lược:</b> Tìm lời xin lỗi và quyền lợi đi kèm.</div>
+</div></div>
+<div class="question-block q3" data-correct="A">
+<div class="question-head"><span class="qnum">188</span><span class="q-color-dot"></span></div>
+<div class="question-en">For what item does Mr. Higgins suggest selecting “Recurring Order”?</div>
+<div class="question-vi">Ông Higgins đề nghị chọn “Recurring Order” cho mặt hàng nào?</div>
+<div class="choices"><button class="choice" data-letter="A" type="button">
+<span class="letter">A</span><span class="choice-copy"><span class="choice-en">Printer paper</span><span class="choice-vi">Giấy in</span></span></button><button class="choice" data-letter="B" type="button">
+<span class="letter">B</span><span class="choice-copy"><span class="choice-en">Toner</span><span class="choice-vi">Mực in</span></span></button><button class="choice" data-letter="C" type="button">
+<span class="letter">C</span><span class="choice-copy"><span class="choice-en">Gel pens</span><span class="choice-vi">Bút gel</span></span></button><button class="choice" data-letter="D" type="button">
+<span class="letter">D</span><span class="choice-copy"><span class="choice-en">Staples</span><span class="choice-vi">Ghim bấm</span></span></button></div>
+<div class="selected-note">Chưa chọn đáp án.</div>
+<div class="answer-panel">
+<div class="answer-title">✓ Đáp án đúng: (A) Printer paper</div>
+<div class="answer-vi">→ Giấy in</div>
+<div class="answer-row"><b>Dẫn chứng:</b> Mặt hàng được đặt mười đơn vị giống nhau là giấy in.</div>
+<div class="answer-row"><b>Giải thích:</b> Trong biên nhận, chỉ giấy in có số lượng 10.</div>
+<div class="tip"><b>Gợi ý chiến lược:</b> Đối chiếu “ten of a particular item” với cột Quantity.</div>
+</div></div>
+<div class="question-block q4" data-correct="B">
+<div class="question-head"><span class="qnum">189</span><span class="q-color-dot"></span></div>
+<div class="question-en">What will Mr. Higgins ask the technical team to look into?</div>
+<div class="question-vi">Ông Higgins sẽ nhờ nhóm kỹ thuật xem xét vấn đề gì?</div>
+<div class="choices"><button class="choice" data-letter="A" type="button">
+<span class="letter">A</span><span class="choice-copy"><span class="choice-en">Improving the Web site’s response rate</span><span class="choice-vi">Cải thiện tốc độ phản hồi trang web</span></span></button><button class="choice" data-letter="B" type="button">
+<span class="letter">B</span><span class="choice-copy"><span class="choice-en">Providing an option to send receipts to multiple e-mail addresses</span><span class="choice-vi">Thêm lựa chọn gửi biên nhận đến nhiều e-mail</span></span></button><button class="choice" data-letter="C" type="button">
+<span class="letter">C</span><span class="choice-copy"><span class="choice-en">Placing a link to order history on the home page</span><span class="choice-vi">Đặt liên kết lịch sử đơn hàng ở trang chủ</span></span></button><button class="choice" data-letter="D" type="button">
+<span class="letter">D</span><span class="choice-copy"><span class="choice-en">Making return labels printable from any device</span><span class="choice-vi">Cho phép in nhãn trả hàng từ mọi thiết bị</span></span></button></div>
+<div class="selected-note">Chưa chọn đáp án.</div>
+<div class="answer-panel">
+<div class="answer-title">✓ Đáp án đúng: (B) Providing an option to send receipts to multiple e-mail addresses</div>
+<div class="answer-vi">→ Thêm lựa chọn gửi biên nhận đến nhiều e-mail</div>
+<div class="answer-row"><b>Dẫn chứng:</b> Ông sẽ chuyển ý tưởng gửi biên nhận đến nhiều e-mail cho nhóm kỹ thuật.</div>
+<div class="answer-row"><b>Giải thích:</b> Đây chính xác là tính năng ông Nakashima đề xuất.</div>
+<div class="tip"><b>Gợi ý chiến lược:</b> Tìm câu có cụm “technical team”.</div>
+</div></div>
+<div class="question-block q5" data-correct="D">
+<div class="question-head"><span class="qnum">190</span><span class="q-color-dot"></span></div>
+<div class="question-en">What is needed to return an item at a Fowler Office Supplies store?</div>
+<div class="question-vi">Cần gì để trả hàng tại cửa hàng Fowler Office Supplies?</div>
+<div class="choices"><button class="choice" data-letter="A" type="button">
+<span class="letter">A</span><span class="choice-copy"><span class="choice-en">The original receipt</span><span class="choice-vi">Biên nhận gốc</span></span></button><button class="choice" data-letter="B" type="button">
+<span class="letter">B</span><span class="choice-copy"><span class="choice-en">A credit card number</span><span class="choice-vi">Số thẻ tín dụng</span></span></button><button class="choice" data-letter="C" type="button">
+<span class="letter">C</span><span class="choice-copy"><span class="choice-en">A confirmation e-mail</span><span class="choice-vi">E-mail xác nhận</span></span></button><button class="choice" data-letter="D" type="button">
+<span class="letter">D</span><span class="choice-copy"><span class="choice-en">The order number</span><span class="choice-vi">Số đơn hàng</span></span></button></div>
+<div class="selected-note">Chưa chọn đáp án.</div>
+<div class="answer-panel">
+<div class="answer-title">✓ Đáp án đúng: (D) The order number</div>
+<div class="answer-vi">→ Số đơn hàng</div>
+<div class="answer-row"><b>Dẫn chứng:</b> Chính sách yêu cầu mang món hàng và số đơn hàng.</div>
+<div class="answer-row"><b>Giải thích:</b> Biên nhận gốc không được yêu cầu; số đơn hàng được nêu rõ.</div>
+<div class="tip"><b>Gợi ý chiến lược:</b> Đọc riêng phần “For in-store returns”.</div>
+</div></div></div></div></div>
+
+</section>
+<section class="exercise-card" id="p191">
+<div class="card-top"><div><span class="exercise-badge">Questions 191–195</span><h2>Crawford and Duval Stores</h2><div class="doc-type">Article, Web site, and receipt / Bài báo, trang web và biên nhận</div></div><div class="legend"><span class="legend-chip q1">Câu 191</span><span class="legend-chip q2">Câu 192</span><span class="legend-chip q3">Câu 193</span><span class="legend-chip q4">Câu 194</span><span class="legend-chip q5">Câu 195</span></div></div>
+<div class="action-row">
+<button class="action key-btn" type="button">🔑 Hiện từ khóa</button>
+<button class="action vi-btn" type="button">🇻🇳 Hiện bản dịch</button>
+<button class="action answer-btn" type="button">✓ Hiện đáp án &amp; giải thích</button>
+</div>
+<div class="two-column-layout"><div class="reading-column"><div class="reading-grid">
+<div class="passage-panel"><div class="panel-label">BÀI ĐỌC / READING PASSAGE</div><div class="passage-text">
+<div class="multi-doc">
+<div class="doc"><h3>Crawford and Duval Opens Brick-and-Mortar Stores</h3>
+<p><b>HONG KONG (18 February)</b>—Crawford and Duval, the online retailer known for handcrafted blankets, decorative pillows, and other household goods, has <span class="hl q1">established four brick-and-mortar stores in Hong Kong</span>. Boutique stores opened in Causeway Bay, Discovery Bay, and Sheung Wan, plus a large department store in Central District.</p>
+<p>The Central District location also boasts <span class="hl q4">an indoor plant department and an on-site café</span> and carries a more extensive selection than the Web site.</p></div>
+<div class="doc"><h3>Web site announcement</h3>
+<p>Each location has <span class="hl q2">an interior designer on staff</span>, so customers can consult an expert while browsing. The Central District location offers free parking.</p>
+<p>Before 1 March, store visitors receive a HK$70 gift card. Members of the online <span class="hl q5">Frequent Purchase Club receive the same benefits in stores, including a 10 percent discount on purchases of HK$500 or more</span>.</p></div>
+<div class="doc"><h3>Customer Receipt — 23 February</h3>
+<table><tr><th>Item</th><th>Price</th></tr><tr><td>Bamboo table lamp</td><td>HK$1,450</td></tr><tr><td>Decorative cushions, set of two</td><td>HK$750</td></tr><tr class="hl q4"><td>Aloe plant in a 7.5-litre planter</td><td>HK$300</td></tr><tr class="hl q3"><td>Machine-washable wool blanket</td><td>HK$2,000</td></tr><tr><th>Subtotal</th><th>HK$4,500</th></tr><tr class="hl q5"><td>Less 10%</td><td>HK$450</td></tr><tr><th>Total</th><th>HK$4,050</th></tr></table>
+<p>Paid by credit card: Mei-Lin Fong<br/><span class="hl q4">Stop at our in-store café for a treat!</span></p></div></div></div></div>
+<div class="translation-panel"><div class="panel-label">BẢN DỊCH TIẾNG VIỆT</div><div class="translation-text">
+<div class="multi-doc"><div class="doc">
+<p>Crawford and Duval, nhà bán lẻ trực tuyến đồ gia dụng, đã mở bốn cửa hàng thực tế tại Hồng Kông: ba cửa hàng nhỏ và một cửa hàng bách hóa lớn tại Central District. Địa điểm Central có khu cây cảnh trong nhà và quán cà phê.</p></div>
+<div class="doc"><p>Mỗi địa điểm có nhà thiết kế nội thất. Khách đến trước ngày 1 tháng 3 nhận thẻ quà tặng. Thành viên Frequent Purchase Club được giảm 10% khi mua từ HK$500.</p></div>
+<div class="doc"><p>Biên nhận ngày 23 tháng 2 của Mei-Lin Fong có đèn, gối, cây lô hội và chăn len có thể giặt máy. Tổng hàng HK$4.500, giảm 10%, còn HK$4.050.</p></div></div></div></div>
+</div></div><div class="question-column"><div class="questions-wrap">
+<div class="question-block q1" data-correct="B">
+<div class="question-head"><span class="qnum">191</span><span class="q-color-dot"></span></div>
+<div class="question-en">What is the purpose of the article?</div>
+<div class="question-vi">Mục đích của bài báo là gì?</div>
+<div class="choices"><button class="choice" data-letter="A" type="button">
+<span class="letter">A</span><span class="choice-copy"><span class="choice-en">To compare locally made products</span><span class="choice-vi">So sánh sản phẩm địa phương</span></span></button><button class="choice" data-letter="B" type="button">
+<span class="letter">B</span><span class="choice-copy"><span class="choice-en">To announce store openings</span><span class="choice-vi">Thông báo việc mở cửa hàng</span></span></button><button class="choice" data-letter="C" type="button">
+<span class="letter">C</span><span class="choice-copy"><span class="choice-en">To list changes to a Web site</span><span class="choice-vi">Liệt kê thay đổi trang web</span></span></button><button class="choice" data-letter="D" type="button">
+<span class="letter">D</span><span class="choice-copy"><span class="choice-en">To review a café</span><span class="choice-vi">Đánh giá quán cà phê</span></span></button></div>
+<div class="selected-note">Chưa chọn đáp án.</div>
+<div class="answer-panel">
+<div class="answer-title">✓ Đáp án đúng: (B) To announce store openings</div>
+<div class="answer-vi">→ Thông báo việc mở cửa hàng</div>
+<div class="answer-row"><b>Dẫn chứng:</b> Tiêu đề và đoạn đầu thông báo bốn cửa hàng thực tế mới.</div>
+<div class="answer-row"><b>Giải thích:</b> Bài báo chủ yếu công bố việc mở các địa điểm bán lẻ.</div>
+<div class="tip"><b>Gợi ý chiến lược:</b> Đọc tiêu đề và câu tin chính đầu tiên.</div>
+</div></div>
+<div class="question-block q2" data-correct="C">
+<div class="question-head"><span class="qnum">192</span><span class="q-color-dot"></span></div>
+<div class="question-en">What does the Web site indicate about Crawford and Duval?</div>
+<div class="question-vi">Trang web cho biết điều gì về Crawford and Duval?</div>
+<div class="choices"><button class="choice" data-letter="A" type="button">
+<span class="letter">A</span><span class="choice-copy"><span class="choice-en">It has store locations around the world.</span><span class="choice-vi">Có cửa hàng trên toàn thế giới.</span></span></button><button class="choice" data-letter="B" type="button">
+<span class="letter">B</span><span class="choice-copy"><span class="choice-en">It has been in business for ten years.</span><span class="choice-vi">Đã kinh doanh mười năm.</span></span></button><button class="choice" data-letter="C" type="button">
+<span class="letter">C</span><span class="choice-copy"><span class="choice-en">It employs interior designers.</span><span class="choice-vi">Công ty tuyển dụng nhà thiết kế nội thất.</span></span></button><button class="choice" data-letter="D" type="button">
+<span class="letter">D</span><span class="choice-copy"><span class="choice-en">It offers free parking at all of its stores.</span><span class="choice-vi">Mọi cửa hàng đều có chỗ đỗ xe miễn phí.</span></span></button></div>
+<div class="selected-note">Chưa chọn đáp án.</div>
+<div class="answer-panel">
+<div class="answer-title">✓ Đáp án đúng: (C) It employs interior designers.</div>
+<div class="answer-vi">→ Công ty tuyển dụng nhà thiết kế nội thất.</div>
+<div class="answer-row"><b>Dẫn chứng:</b> Mỗi địa điểm có một nhà thiết kế nội thất trong đội ngũ.</div>
+<div class="answer-row"><b>Giải thích:</b> Điều này cho thấy công ty sử dụng/thuê các nhà thiết kế nội thất.</div>
+<div class="tip"><b>Gợi ý chiến lược:</b> Tìm nghề nghiệp được bố trí tại mỗi cửa hàng.</div>
+</div></div>
+<div class="question-block q3" data-correct="A">
+<div class="question-head"><span class="qnum">193</span><span class="q-color-dot"></span></div>
+<div class="question-en">According to the receipt, what is indicated about the blanket?</div>
+<div class="question-vi">Theo biên nhận, điều gì được cho biết về chiếc chăn?</div>
+<div class="choices"><button class="choice" data-letter="A" type="button">
+<span class="letter">A</span><span class="choice-copy"><span class="choice-en">It can be washed by machine.</span><span class="choice-vi">Có thể giặt bằng máy.</span></span></button><button class="choice" data-letter="B" type="button">
+<span class="letter">B</span><span class="choice-copy"><span class="choice-en">It is made of cotton.</span><span class="choice-vi">Được làm từ cotton.</span></span></button><button class="choice" data-letter="C" type="button">
+<span class="letter">C</span><span class="choice-copy"><span class="choice-en">It is queen-sized.</span><span class="choice-vi">Có kích thước queen.</span></span></button><button class="choice" data-letter="D" type="button">
+<span class="letter">D</span><span class="choice-copy"><span class="choice-en">It comes in a set with pillows.</span><span class="choice-vi">Đi kèm thành bộ với gối.</span></span></button></div>
+<div class="selected-note">Chưa chọn đáp án.</div>
+<div class="answer-panel">
+<div class="answer-title">✓ Đáp án đúng: (A) It can be washed by machine.</div>
+<div class="answer-vi">→ Có thể giặt bằng máy.</div>
+<div class="answer-row"><b>Dẫn chứng:</b> Tên mặt hàng là “Machine-washable wool blanket”.</div>
+<div class="answer-row"><b>Giải thích:</b> “Machine-washable” nghĩa là có thể giặt bằng máy.</div>
+<div class="tip"><b>Gợi ý chiến lược:</b> Tách nghĩa tính từ ghép trong tên sản phẩm.</div>
+</div></div>
+<div class="question-block q4" data-correct="D">
+<div class="question-head"><span class="qnum">194</span><span class="q-color-dot"></span></div>
+<div class="question-en">Where most likely did Ms. Fong make her purchase?</div>
+<div class="question-vi">Bà Fong nhiều khả năng mua hàng ở đâu?</div>
+<div class="choices"><button class="choice" data-letter="A" type="button">
+<span class="letter">A</span><span class="choice-copy"><span class="choice-en">On a Web site</span><span class="choice-vi">Trên trang web</span></span></button><button class="choice" data-letter="B" type="button">
+<span class="letter">B</span><span class="choice-copy"><span class="choice-en">In a boutique shop</span><span class="choice-vi">Trong cửa hàng nhỏ</span></span></button><button class="choice" data-letter="C" type="button">
+<span class="letter">C</span><span class="choice-copy"><span class="choice-en">At a café</span><span class="choice-vi">Tại quán cà phê</span></span></button><button class="choice" data-letter="D" type="button">
+<span class="letter">D</span><span class="choice-copy"><span class="choice-en">In a department store</span><span class="choice-vi">Trong cửa hàng bách hóa</span></span></button></div>
+<div class="selected-note">Chưa chọn đáp án.</div>
+<div class="answer-panel">
+<div class="answer-title">✓ Đáp án đúng: (D) In a department store</div>
+<div class="answer-vi">→ Trong cửa hàng bách hóa</div>
+<div class="answer-row"><b>Dẫn chứng:</b> Bà mua cây lô hội và biên nhận nhắc quán cà phê; chỉ địa điểm Central có khu cây và quán cà phê.</div>
+<div class="answer-row"><b>Giải thích:</b> Địa điểm Central được mô tả là cửa hàng bách hóa có cả khu cây và quán cà phê.</div>
+<div class="tip"><b>Gợi ý chiến lược:</b> Kết hợp mặt hàng trên biên nhận với đặc điểm riêng của từng địa điểm.</div>
+</div></div>
+<div class="question-block q5" data-correct="B">
+<div class="question-head"><span class="qnum">195</span><span class="q-color-dot"></span></div>
+<div class="question-en">What is suggested about Ms. Fong?</div>
+<div class="question-vi">Điều gì được suy ra về bà Fong?</div>
+<div class="choices"><button class="choice" data-letter="A" type="button">
+<span class="letter">A</span><span class="choice-copy"><span class="choice-en">She often buys food from Crawford and Duval.</span><span class="choice-vi">Bà thường mua đồ ăn ở Crawford and Duval.</span></span></button><button class="choice" data-letter="B" type="button">
+<span class="letter">B</span><span class="choice-copy"><span class="choice-en">She is a member of the Frequent Purchase Club.</span><span class="choice-vi">Bà là thành viên Frequent Purchase Club.</span></span></button><button class="choice" data-letter="C" type="button">
+<span class="letter">C</span><span class="choice-copy"><span class="choice-en">She applied a gift card to her purchase.</span><span class="choice-vi">Bà dùng thẻ quà tặng cho giao dịch.</span></span></button><button class="choice" data-letter="D" type="button">
+<span class="letter">D</span><span class="choice-copy"><span class="choice-en">She shopped during a grand-opening event.</span><span class="choice-vi">Bà mua sắm trong sự kiện khai trương.</span></span></button></div>
+<div class="selected-note">Chưa chọn đáp án.</div>
+<div class="answer-panel">
+<div class="answer-title">✓ Đáp án đúng: (B) She is a member of the Frequent Purchase Club.</div>
+<div class="answer-vi">→ Bà là thành viên Frequent Purchase Club.</div>
+<div class="answer-row"><b>Dẫn chứng:</b> Biên nhận áp dụng giảm 10%; trang web nói thành viên câu lạc bộ được mức giảm này.</div>
+<div class="answer-row"><b>Giải thích:</b> Khoản giảm 10% cho đơn trên HK$500 là quyền lợi thành viên.</div>
+<div class="tip"><b>Gợi ý chiến lược:</b> Đối chiếu dòng giảm giá trên biên nhận với điều kiện ưu đãi trên trang web.</div>
+</div></div></div></div></div>
+
+</section>
+<section class="exercise-card" id="p196">
+<div class="card-top"><div><span class="exercise-badge">Questions 196–200</span><h2>Osawa Corporate Team Building</h2><div class="doc-type">Web pages / Các trang web</div></div><div class="legend"><span class="legend-chip q1">Câu 196</span><span class="legend-chip q2">Câu 197</span><span class="legend-chip q3">Câu 198</span><span class="legend-chip q4">Câu 199</span><span class="legend-chip q5">Câu 200</span></div></div>
+<div class="action-row">
+<button class="action key-btn" type="button">🔑 Hiện từ khóa</button>
+<button class="action vi-btn" type="button">🇻🇳 Hiện bản dịch</button>
+<button class="action answer-btn" type="button">✓ Hiện đáp án &amp; giải thích</button>
+</div>
+<div class="two-column-layout"><div class="reading-column"><div class="reading-grid">
+<div class="passage-panel"><div class="panel-label">BÀI ĐỌC / READING PASSAGE</div><div class="passage-text">
+<div class="multi-doc">
+<div class="doc"><h3>Osawa Corporate Team Building</h3>
+<p><b>Scavenger Hunt</b>—An outdoor game in which teams find and photograph listed objects. Group size: 10–50 people. <span class="hl q1">Time: 3 hours.</span></p>
+<p><b>Game Day</b>—High-energy activities building teamwork, communication, and problem-solving. <span class="hl q2">Group size: 20–500 people.</span> Time: 2 hours.</p>
+<p><b>Team Painting</b>—Outdoor group painting. Group size: 6–30. Time: 1–2 hours.</p>
+<p><b>Robot Building</b>—Teams build robots for challenges. Group size: 10–30. Time: 2–3 hours.</p>
+<p><b>All Chocolate</b>—Build a chocolate tower and learn from a chocolatier. Group size: 8–150. Time: 2 hours.</p>
+<p><span class="hl q3">Book an event in October and receive 15 percent off.</span></p></div>
+<div class="doc"><h3>Request by Alexandra Peterson — Whitten Tech</h3>
+<p><b>Location and date:</b> Downtown Boston, <span class="hl q3">October 15</span><br/><b>Top choices:</b> 1. Game Day; 2. Scavenger Hunt; 3. Team Painting<br/><b>Participants:</b> 28</p>
+<p>We want a fun outdoor event for our sales team before the busy selling season.</p></div>
+<div class="doc"><h3>Review posted by Whitten Tech on October 20</h3>
+<p>Our team hired Osawa to lead a <span class="hl q4">Scavenger Hunt</span> for the 28 sales staff. The facilitator was excellent, and everyone enjoyed exploring the city and learning its history. The only downside was that <span class="hl q5">we did not realize how far we would be walking. It would have been helpful to know the walking distance</span>.</p></div></div></div></div>
+<div class="translation-panel"><div class="panel-label">BẢN DỊCH TIẾNG VIỆT</div><div class="translation-text">
+<div class="multi-doc"><div class="doc">
+<p>Osawa cung cấp các hoạt động xây dựng đội nhóm. Scavenger Hunt ngoài trời kéo dài ba giờ cho 10–50 người. Game Day phù hợp 20–500 người. Các lựa chọn khác gồm Team Painting, Robot Building và All Chocolate. Đặt sự kiện trong tháng Mười được giảm 15%.</p></div>
+<div class="doc"><p>Alexandra Peterson của Whitten Tech yêu cầu sự kiện ngoài trời ngày 15 tháng Mười cho 28 nhân viên bán hàng. Lựa chọn ưu tiên là Game Day, Scavenger Hunt và Team Painting.</p></div>
+<div class="doc"><p>Đánh giá sau sự kiện cho biết công ty đã tham gia Scavenger Hunt. Mọi người thích khám phá thành phố, nhưng thất vọng vì không được thông báo trước quãng đường phải đi bộ.</p></div></div></div></div>
+</div></div><div class="question-column"><div class="questions-wrap">
+<div class="question-block q1" data-correct="D">
+<div class="question-head"><span class="qnum">196</span><span class="q-color-dot"></span></div>
+<div class="question-en">What does the first Web page indicate about the Scavenger Hunt?</div>
+<div class="question-vi">Trang web đầu cho biết điều gì về Scavenger Hunt?</div>
+<div class="choices"><button class="choice" data-letter="A" type="button">
+<span class="letter">A</span><span class="choice-copy"><span class="choice-en">It requires participants to rent a camera.</span><span class="choice-vi">Người tham gia phải thuê máy ảnh.</span></span></button><button class="choice" data-letter="B" type="button">
+<span class="letter">B</span><span class="choice-copy"><span class="choice-en">It concludes with prizes for participants.</span><span class="choice-vi">Kết thúc bằng việc trao giải.</span></span></button><button class="choice" data-letter="C" type="button">
+<span class="letter">C</span><span class="choice-copy"><span class="choice-en">It is a suitable activity for indoors.</span><span class="choice-vi">Phù hợp tổ chức trong nhà.</span></span></button><button class="choice" data-letter="D" type="button">
+<span class="letter">D</span><span class="choice-copy"><span class="choice-en">It takes three hours to complete.</span><span class="choice-vi">Mất ba giờ để hoàn thành.</span></span></button></div>
+<div class="selected-note">Chưa chọn đáp án.</div>
+<div class="answer-panel">
+<div class="answer-title">✓ Đáp án đúng: (D) It takes three hours to complete.</div>
+<div class="answer-vi">→ Mất ba giờ để hoàn thành.</div>
+<div class="answer-row"><b>Dẫn chứng:</b> Mô tả ghi rõ “Time: 3 hours”.</div>
+<div class="answer-row"><b>Giải thích:</b> Thời lượng của hoạt động là ba giờ.</div>
+<div class="tip"><b>Gợi ý chiến lược:</b> Tìm dòng thời gian trong phần mô tả hoạt động.</div>
+</div></div>
+<div class="question-block q2" data-correct="A">
+<div class="question-head"><span class="qnum">197</span><span class="q-color-dot"></span></div>
+<div class="question-en">What event is best for a group of more than 200 people?</div>
+<div class="question-vi">Sự kiện nào phù hợp nhất với nhóm hơn 200 người?</div>
+<div class="choices"><button class="choice" data-letter="A" type="button">
+<span class="letter">A</span><span class="choice-copy"><span class="choice-en">Game Day</span><span class="choice-vi">Ngày hội trò chơi</span></span></button><button class="choice" data-letter="B" type="button">
+<span class="letter">B</span><span class="choice-copy"><span class="choice-en">Team Painting</span><span class="choice-vi">Vẽ tranh nhóm</span></span></button><button class="choice" data-letter="C" type="button">
+<span class="letter">C</span><span class="choice-copy"><span class="choice-en">Robot Building</span><span class="choice-vi">Lắp ráp robot</span></span></button><button class="choice" data-letter="D" type="button">
+<span class="letter">D</span><span class="choice-copy"><span class="choice-en">All Chocolate</span><span class="choice-vi">Hoạt động sô-cô-la</span></span></button></div>
+<div class="selected-note">Chưa chọn đáp án.</div>
+<div class="answer-panel">
+<div class="answer-title">✓ Đáp án đúng: (A) Game Day</div>
+<div class="answer-vi">→ Ngày hội trò chơi</div>
+<div class="answer-row"><b>Dẫn chứng:</b> Game Day cho phép nhóm từ 20 đến 500 người.</div>
+<div class="answer-row"><b>Giải thích:</b> Đây là lựa chọn duy nhất trong đáp án có sức chứa vượt 200 người.</div>
+<div class="tip"><b>Gợi ý chiến lược:</b> So sánh giới hạn số người tối đa của từng hoạt động.</div>
+</div></div>
+<div class="question-block q3" data-correct="B">
+<div class="question-head"><span class="qnum">198</span><span class="q-color-dot"></span></div>
+<div class="question-en">What is suggested about Ms. Peterson?</div>
+<div class="question-vi">Điều gì được suy ra về bà Peterson?</div>
+<div class="choices"><button class="choice" data-letter="A" type="button">
+<span class="letter">A</span><span class="choice-copy"><span class="choice-en">She has joined the Robot Building event in the past.</span><span class="choice-vi">Bà từng tham gia Robot Building.</span></span></button><button class="choice" data-letter="B" type="button">
+<span class="letter">B</span><span class="choice-copy"><span class="choice-en">She will receive a discount on an event.</span><span class="choice-vi">Bà sẽ được giảm giá sự kiện.</span></span></button><button class="choice" data-letter="C" type="button">
+<span class="letter">C</span><span class="choice-copy"><span class="choice-en">She recently started a job at Whitten Tech.</span><span class="choice-vi">Bà vừa bắt đầu làm tại Whitten Tech.</span></span></button><button class="choice" data-letter="D" type="button">
+<span class="letter">D</span><span class="choice-copy"><span class="choice-en">She used to be an event planner.</span><span class="choice-vi">Bà từng là người tổ chức sự kiện.</span></span></button></div>
+<div class="selected-note">Chưa chọn đáp án.</div>
+<div class="answer-panel">
+<div class="answer-title">✓ Đáp án đúng: (B) She will receive a discount on an event.</div>
+<div class="answer-vi">→ Bà sẽ được giảm giá sự kiện.</div>
+<div class="answer-row"><b>Dẫn chứng:</b> Sự kiện được đặt ngày 15 tháng Mười, và đặt trong tháng Mười được giảm 15%.</div>
+<div class="answer-row"><b>Giải thích:</b> Ngày đặt phù hợp điều kiện nhận giảm giá.</div>
+<div class="tip"><b>Gợi ý chiến lược:</b> Kết hợp ngày sự kiện với chương trình khuyến mãi.</div>
+</div></div>
+<div class="question-block q4" data-correct="C">
+<div class="question-head"><span class="qnum">199</span><span class="q-color-dot"></span></div>
+<div class="question-en">What can be concluded about Whitten Tech?</div>
+<div class="question-vi">Có thể kết luận gì về Whitten Tech?</div>
+<div class="choices"><button class="choice" data-letter="A" type="button">
+<span class="letter">A</span><span class="choice-copy"><span class="choice-en">It changed its number of event participants.</span><span class="choice-vi">Công ty thay đổi số người tham gia.</span></span></button><button class="choice" data-letter="B" type="button">
+<span class="letter">B</span><span class="choice-copy"><span class="choice-en">It provided staff with free museum passes.</span><span class="choice-vi">Công ty cấp vé bảo tàng miễn phí.</span></span></button><button class="choice" data-letter="C" type="button">
+<span class="letter">C</span><span class="choice-copy"><span class="choice-en">It was unable to schedule its first-choice activity.</span><span class="choice-vi">Công ty không thể xếp hoạt động ưu tiên đầu tiên.</span></span></button><button class="choice" data-letter="D" type="button">
+<span class="letter">D</span><span class="choice-copy"><span class="choice-en">It was not able to hold its event outside.</span><span class="choice-vi">Công ty không thể tổ chức ngoài trời.</span></span></button></div>
+<div class="selected-note">Chưa chọn đáp án.</div>
+<div class="answer-panel">
+<div class="answer-title">✓ Đáp án đúng: (C) It was unable to schedule its first-choice activity.</div>
+<div class="answer-vi">→ Công ty không thể xếp hoạt động ưu tiên đầu tiên.</div>
+<div class="answer-row"><b>Dẫn chứng:</b> Yêu cầu xếp Game Day đầu tiên nhưng đánh giá cho biết họ tham gia Scavenger Hunt.</div>
+<div class="answer-row"><b>Giải thích:</b> Việc dùng lựa chọn thứ hai cho thấy hoạt động ưu tiên đầu không được xếp.</div>
+<div class="tip"><b>Gợi ý chiến lược:</b> So sánh thứ tự ưu tiên trong yêu cầu với hoạt động thực tế trong đánh giá.</div>
+</div></div>
+<div class="question-block q5" data-correct="B">
+<div class="question-head"><span class="qnum">200</span><span class="q-color-dot"></span></div>
+<div class="question-en">According to the review, what was disappointing about the event?</div>
+<div class="question-vi">Theo đánh giá, điều gì gây thất vọng về sự kiện?</div>
+<div class="choices"><button class="choice" data-letter="A" type="button">
+<span class="letter">A</span><span class="choice-copy"><span class="choice-en">The focus on local history</span><span class="choice-vi">Việc tập trung vào lịch sử địa phương</span></span></button><button class="choice" data-letter="B" type="button">
+<span class="letter">B</span><span class="choice-copy"><span class="choice-en">The lack of information about walking distances</span><span class="choice-vi">Thiếu thông tin về quãng đường đi bộ</span></span></button><button class="choice" data-letter="C" type="button">
+<span class="letter">C</span><span class="choice-copy"><span class="choice-en">The difficulty in keeping the group together</span><span class="choice-vi">Khó giữ nhóm đi cùng nhau</span></span></button><button class="choice" data-letter="D" type="button">
+<span class="letter">D</span><span class="choice-copy"><span class="choice-en">The uninteresting facilitator</span><span class="choice-vi">Người hướng dẫn không thú vị</span></span></button></div>
+<div class="selected-note">Chưa chọn đáp án.</div>
+<div class="answer-panel">
+<div class="answer-title">✓ Đáp án đúng: (B) The lack of information about walking distances</div>
+<div class="answer-vi">→ Thiếu thông tin về quãng đường đi bộ</div>
+<div class="answer-row"><b>Dẫn chứng:</b> Người viết không biết phải đi bộ xa và muốn được thông báo trước quãng đường.</div>
+<div class="answer-row"><b>Giải thích:</b> Đây là “the only downside” được nêu trong đánh giá.</div>
+<div class="tip"><b>Gợi ý chiến lược:</b> Tìm câu có cụm “The only downside”.</div>
+</div></div></div></div></div>
+
+</section></main><footer>READING TEST 2 · TOEIC PART 7 · Questions 147–200</footer><script>
+const cards=[...document.querySelectorAll('.exercise-card')];
+function updateProgress(){document.getElementById('progress').textContent=`Đã chọn ${document.querySelectorAll('.choice.selected').length}/54 câu`;}
+function setKeywords(card,show,auto=false){card.classList.toggle('show-keywords',show);card.querySelector('.key-btn').textContent=show?'🔑 Ẩn từ khóa':'🔑 Hiện từ khóa';if(auto&&show)card.dataset.auto='1';if(!show)delete card.dataset.auto;}
+function mark(card,show){card.querySelectorAll('.question-block').forEach(q=>{const correct=q.dataset.correct;q.querySelectorAll('.choice').forEach(c=>{c.classList.remove('correct','wrong');if(show&&c.dataset.letter===correct)c.classList.add('correct');if(show&&c.classList.contains('selected')&&c.dataset.letter!==correct)c.classList.add('wrong');});});}
+function setAnswers(card,show){card.classList.toggle('show-answers',show);mark(card,show);if(show&&!card.classList.contains('show-keywords'))setKeywords(card,true,true);else if(!show&&card.dataset.auto==='1')setKeywords(card,false);}
+document.addEventListener('click',e=>{
+ const choice=e.target.closest('.choice');if(choice){const q=choice.closest('.question-block'),card=choice.closest('.exercise-card');q.querySelectorAll('.choice').forEach(c=>c.classList.remove('selected','wrong'));choice.classList.add('selected');q.querySelector('.selected-note').textContent=`Bạn đã chọn: ${choice.dataset.letter}`;if(card.classList.contains('show-answers'))mark(card,true);updateProgress();return;}
+ const card=e.target.closest('.exercise-card');if(!card)return;
+ if(e.target.closest('.key-btn')){delete card.dataset.auto;setKeywords(card,!card.classList.contains('show-keywords'));}
+ if(e.target.closest('.vi-btn')){card.classList.toggle('show-vi');e.target.closest('.vi-btn').textContent=card.classList.contains('show-vi')?'🇻🇳 Ẩn bản dịch':'🇻🇳 Hiện bản dịch';}
+ if(e.target.closest('.answer-btn')){const show=!card.classList.contains('show-answers');setAnswers(card,show);e.target.closest('.answer-btn').textContent=show?'✓ Ẩn đáp án & giải thích':'✓ Hiện đáp án & giải thích';}
+});
+document.getElementById('allKeys').onclick=function(){const show=!cards.every(c=>c.classList.contains('show-keywords'));cards.forEach(c=>{delete c.dataset.auto;setKeywords(c,show)});this.textContent=show?'🔑 Ẩn tất cả từ khóa':'🔑 Hiện tất cả từ khóa';};
+document.getElementById('allVi').onclick=function(){const show=!cards.every(c=>c.classList.contains('show-vi'));cards.forEach(c=>{c.classList.toggle('show-vi',show);c.querySelector('.vi-btn').textContent=show?'🇻🇳 Ẩn bản dịch':'🇻🇳 Hiện bản dịch';});this.textContent=show?'🇻🇳 Ẩn tất cả bản dịch':'🇻🇳 Hiện tất cả bản dịch';};
+document.getElementById('allAnswers').onclick=function(){const show=!cards.every(c=>c.classList.contains('show-answers'));cards.forEach(c=>{setAnswers(c,show);c.querySelector('.answer-btn').textContent=show?'✓ Ẩn đáp án & giải thích':'✓ Hiện đáp án & giải thích';});this.textContent=show?'✓ Ẩn tất cả đáp án':'✓ Hiện tất cả đáp án';};
+document.getElementById('reset').onclick=function(){cards.forEach(c=>{c.classList.remove('show-answers','show-keywords','show-vi');delete c.dataset.auto;c.querySelectorAll('.choice').forEach(x=>x.classList.remove('selected','correct','wrong'));c.querySelectorAll('.selected-note').forEach(x=>x.textContent='Chưa chọn đáp án.');c.querySelector('.answer-btn').textContent='✓ Hiện đáp án & giải thích';c.querySelector('.key-btn').textContent='🔑 Hiện từ khóa';c.querySelector('.vi-btn').textContent='🇻🇳 Hiện bản dịch';});document.getElementById('allAnswers').textContent='✓ Hiện tất cả đáp án';document.getElementById('allKeys').textContent='🔑 Hiện tất cả từ khóa';document.getElementById('allVi').textContent='🇻🇳 Hiện tất cả bản dịch';updateProgress();window.scrollTo({top:0,behavior:'smooth'});};updateProgress();
+</script></body></html>
